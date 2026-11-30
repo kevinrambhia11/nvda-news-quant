@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-11-30T17:11:15",
+  "ticker": "NVDA",
+  "entry_day": "2026-11-30",
+  "last_close": 150.49,
+  "model_trained_through": "2026-11-24",
+  "gap_context": {
+    "prev_close": 150.49,
+    "latest": 149.2,
+    "gap_pct": -0.0086,
+    "session": "pre-market",
+    "as_of_et": "06:41 ET"
+  },
+  "model_prob_up": 0.5338,
+  "prob_big_move": 0.5897,
+  "big_move_threshold": 0.0187,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.112,
+  "headline_count": 149,
+  "article_count": 191,
+  "fulltext": {
+    "stories": 149,
+    "read_full": 96,
+    "read_partial": 8,
+    "headline_only": 45,
+    "alt_searches": 12,
+    "elapsed_s": 152.5
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 0,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5068,
+  "brain_top_news": [
+    {
+      "headline": "why redburn downgraded broadcom avgo despite surging ai revenue 1868738",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.0023,
+      "impact": -0.01315
+    },
+    {
+      "headline": "prediction broadcom stock could have another big year as ai chip revenue accelerates",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0023,
+      "impact": -0.0043
+    },
+    {
+      "headline": "semiconductor chips are now more valuable than oil says a deutsche bank analysis n4959765",
+      "source": "pjmedia.com",
+      "category": "competitors",
+      "weight": 0.0022,
+      "impact": -0.0089
+    },
+    {
+      "headline": "74511 celulares chips dimensity para quem quer desempenho",
+      "source": "oficinadanet.com.br",
+      "category": "competitors",
+      "weight": 0.0022,
+      "impact": -0.00624
+    },
+    {
+      "headline": "semiconductor chips are the new oil",
+      "source": "technews.tw",
+      "category": "competitors",
+      "weight": 0.0022,
+      "impact": -0.0051
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia halts server shipments to four Southeast Asian countries, FT reports - Reuters",
+      "source": "Reuters",
+      "score": -0.956,
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOM1ZtZ1FmQ3d0Nk9xZzFmaDNtd3ZURjZ1cm1sWkptUktqcm1aOUc3eWpIYjVpUGoxWGxWd2FjRTZiTzBGRGtaTTA3ZUFsTEJLNk5BV3VfV2VKNHJVbk1mTDJqYkZkdEFPQ09jdzVHRzBHazlKVko5bVp4WDZMSUpUaEpyZk5ZUUUxbm42MjBIRWJCaGZzVXRkNklKN2dfdDRES3RwazQ1UU55Q3Bf?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Anthropic gains, Nvidia dips as AI trade stays in focus",
+      "source": "finviz",
+      "score": -0.938,
+      "url": "https://www.marketwatch.com/livecoverage/stock-market-today-dow-s-p-500-nasdaq-chip-names-south-korea-double-stock-rescue-fund-15-billion/card/anthropic-gains-nvidia-dips-as-ai-trade-stays-in-focus-cGTjkXr9JoraE9KwMHoY?mod=mw_FV",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nvidia Is Headed for Its Worst Month Since April 2022. History Says What the Stock Usually Did Next. - The Motley Fool",
+      "source": "google_news",
+      "score": -0.933,
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOWtsVUVYRmUzTHNzb0IyUlJTYzVSbnhPTlVJOFdZRkhBdkoxLTdheGM4S2pFRW1jR3Nyd2FtZjJnOVZVN2NaeDdrMnNaREVrR0I2ZHJfaWtzVndMSGpLalFLakpUQ1NKdW04M0VwVkoxZHFLRzUxeWI0bWlnWjZWdGl6N1RJRnJ1dWpZRjVLRUVobk90ZmdQTVRNN211ekFhWUpaVlNsTzVSQ2N1OG9ISVNIb0poQWVZUElUYVdkOHRJdE5XUGNhYk1HeUVBaURZTkpLSHFWODg?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "These stocks soared the most during a wild week highlighted by Huang\u2019s return to Nvidia - MarketWatch",
+      "source": "MarketWatch",
+      "score": 0.94,
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQMWh2ems4azAwYlZLLXh2X20zd0RsLWR4RFc1N1BmZ0NQTFpka096dVROdlZlYkV3SUQwcFdTNldWci1lZk9UeGlrTHNQRWo0RS15eE41Qm53N3c0LVBXNm9UOVJDV2RCUmQ1cmRIcW5xdEZMam5pakRtV0ZtY1FwSldDUmJTbG5rZnhmZVNybU5HWGRyRFB0V3l6NDJmZXBhYWVjai0tazBpN1hibE85bjFDRWV0WEdHcm9CZUJvWllEY0RrajlqZw?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nasdaq Futures Rise As Tech Stocks Extend Gains  NVDA, SKHY, MRVL, SNDK In Focus",
+      "source": "finviz",
+      "score": 0.887,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nasdaq-futures-rise-tech-stocks-102541646.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "First Look: Asian Stocks Rebound, Nvidia Faces Export Curbs, Spa - GuruFocus",
+      "source": "GuruFocus",
+      "score": 0.756,
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYjY4MVd5UkRsM3BPUmtIRWZkZW5sMFUtZWRmaktSMUg1TmxKdEIyVUNsQ0Y2d19pQnczbkliMVl6RXpjdG5aWVoydUQxYV9hVkowTXpNUzcwZGVWT3J5VWhNV2RDYzFUczNrU3o0WGxXSkt1djFhLUxyVkVaYk5aSUlQZU1NU3lGN3l1cTZOelFPV0VrLXd4eEt3X3VvYmhiUnBFZlhZbnU2U3RNcVUzbnNsTVY2bmdiYzgxdTR1M1dkQUVZMGc?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ]
+}
