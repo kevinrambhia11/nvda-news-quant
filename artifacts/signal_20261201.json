@@ -1,0 +1,140 @@
+{
+  "generated_at": "2026-12-01T17:07:06",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-01",
+  "last_close": 152.55,
+  "model_trained_through": "2026-11-24",
+  "gap_context": {
+    "prev_close": 152.55,
+    "latest": 160.4,
+    "gap_pct": 0.0515,
+    "session": "pre-market",
+    "as_of_et": "06:37 ET"
+  },
+  "model_prob_up": 0.5316,
+  "prob_big_move": 0.5269,
+  "big_move_threshold": 0.0195,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.0238,
+  "headline_count": 176,
+  "article_count": 210,
+  "fulltext": {
+    "stories": 176,
+    "read_full": 93,
+    "read_partial": 6,
+    "headline_only": 77,
+    "alt_searches": 12,
+    "elapsed_s": 135.6
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 12,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5185,
+  "brain_top_news": [
+    {
+      "headline": "s p 500 remains on track for worst month since 2008 as chips rebound 1781723",
+      "source": "econotimes.com",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.00783
+    },
+    {
+      "headline": "nvidias share of tsmcs cowos capacity is set to decrease",
+      "source": "technews.tw",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.01609
+    },
+    {
+      "headline": "chip index jumps 4 7 heading into a busy stretch of earnings",
+      "source": "owensoundsuntimes.com",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.01196
+    },
+    {
+      "headline": "qualcomms next flagship snapdragon could drop lpddr6 and the memory crunch may be why",
+      "source": "digitaltrends.com",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.005
+    },
+    {
+      "headline": "nvidia revenue climbs 103 to 115 8 billion broadcom ai revenue jumps 221 1781834",
+      "source": "econotimes.com",
+      "category": "competitors",
+      "weight": 0.0055,
+      "impact": -0.01289
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Michael Burry Flags Nvidia Stock Risk After Report Of 40% Drop In AI Chip Rental Prices - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.952,
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWWhMbV9FOW1RV3RWVFpLa2ZYMUZTU0NUS1hGb2tjc3phVDc1SzZmWExwaVhJNm5YVHQ1YzJqd2xkQlpVbVhqZzUtUW5TUTI4eUVkZ2VaRUUzR1JjeERNeVd0WG1oMXFsd0RycnNJWDIzQ3VzQnlSVnhNY0poUWlPMGhXeE1uUkVJVlNnZGxuZ3NWdDZWQjNVXzUtcGdqQQ?oc=5",
+      "n_sources": 2,
+      "also_from": [
+        "finviz"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia Has Fallen 40% Before. Here's What Happened in the Next 12 Months. - The Motley Fool",
+      "source": "google_news",
+      "score": -0.906,
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOOVktS3ZZWm9OejQ5dS1NRzRDMTNOSU83a0hXY3ZJa1ljYVo4M3JDODlPdHA3MkFkYURNSGxyRDhfSWxBTVNxZVFrcmtMbmNCSVdteDQ2QW1wRWZKZ0VPdkJBX0J6SDRLR0ROSFgxMGpnYk1aMmFkUE8yVXNCNnJWMGhKVU43TTBfOGdrY1R2eURFYThwZm1ieEVMNUQ0U3ppTW9ScEJn?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    },
+    {
+      "title": "Nvidia's Blackwell discovery in China puts Taiwan's AI server supply chain under scrutiny",
+      "source": "finviz",
+      "score": -0.865,
+      "url": "https://www.digitimes.com/news/a20261130VL202/nvidia-taiwan-ai-server-blackwell-ceo.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "partial",
+      "read_from": "www.digitimes.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "NVDA Stock Surges 3% as Nvidia Teams Up With SpaceX to Bring AI Supercomputers to Space - Benzinga",
+      "source": "google_news",
+      "score": 0.929,
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOM1BEM25aRWJRYkFwMmlfb1dPNGVMMGl1NmdIMk03SklpUlRHdFgxZ2Etdy1hVnpncTJ4dkRMMFA5Yndvd2FybW5WajJRZDBld3lzUE5KQ1JiNzNSOXVfcXBrSFFVVEhnZF9nZlZaTTJnT2tHUjBjTGJqbWhXYVBRVnowanpCRDJXc0FiMFU3eVlONzNUWkVROGRUcFdrcHhva1dvVjJfV284eU52MTJ3THJlSnVlNHV6OFR3a011UnYxa2Y0czE0VUsyVmQyXzQ3X3RiUFJn?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "CrowdStrike Expands Nvidia Partnership To Bring High-Performance AI Inference To Falcon Guardian",
+      "source": "yahoo_rss",
+      "score": 0.893,
+      "url": "https://stocktwits.com/news-articles/markets/equity/crowdstrike-expands-nvidia-partnership-to-bring-high-performance-ai-inference-to-falcon-guardian/cNP6JanR9oQ?.tsrc=rss",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "stocktwits.com"
+    },
+    {
+      "title": "Memory chip stocks Micron, SK Hynix, and Sandisk extend gains ahead of Nvidia's Huang hearings - Yahoo Finance",
+      "source": "google_news",
+      "score": 0.845,
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNcGdKaDhXcENXUUVoT20yT05OZmhreVlkcTFqSFpzeFRpenI2WkFzaGIzYXZIVUw5SUptemFlOVU3ZVYxYm10eXpVbTE1ZW9Cb1hVMGh6M21tLUItVlliSnNKRThOdi16RE1tSE94RF9IWkhhc29uVjhEd0ROVnJUMEdPVElYa3hsYmxzYVhKSVpTSllQTmNlaHBUQmR5M3JsSjBFWVNjcTllcGJlQk9XSDhyLTV0eTlmZ2VSbF9XWEFCRVdwWnpNUEp3b3IxTVFzRXd6NVRhTTBNaWJWd2cwdHJEX0V2cU1GUnc?oc=5",
+      "n_sources": 2,
+      "also_from": [
+        "finviz"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}

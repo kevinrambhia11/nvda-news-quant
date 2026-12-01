@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-11-30",
-  "generated_at": "2026-11-30T17:06:43",
+  "entry_day": "2026-12-01",
+  "generated_at": "2026-12-01T17:03:23",
   "articles": [
     {
-      "headline": "why redburn downgraded broadcom avgo despite surging ai revenue 1868738",
-      "source": "insidermonkey.com",
+      "headline": "s p 500 remains on track for worst month since 2008 as chips rebound 1781723",
+      "source": "econotimes.com",
       "category": "competitors",
-      "weight": 0.0023,
-      "impact": -0.01315
+      "weight": 0.0056,
+      "impact": -0.00783
     },
     {
-      "headline": "prediction broadcom stock could have another big year as ai chip revenue accelerates",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0023,
-      "impact": -0.0043
-    },
-    {
-      "headline": "semiconductor chips are now more valuable than oil says a deutsche bank analysis n4959765",
-      "source": "pjmedia.com",
-      "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.0089
-    },
-    {
-      "headline": "74511 celulares chips dimensity para quem quer desempenho",
-      "source": "oficinadanet.com.br",
-      "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.00624
-    },
-    {
-      "headline": "semiconductor chips are the new oil",
+      "headline": "nvidias share of tsmcs cowos capacity is set to decrease",
       "source": "technews.tw",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.0051
+      "weight": 0.0056,
+      "impact": -0.01609
     },
     {
-      "headline": "sandisk leads listed u s semiconductor and storage stocks nvidia falls 1781205",
+      "headline": "chip index jumps 4 7 heading into a busy stretch of earnings",
+      "source": "owensoundsuntimes.com",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.01196
+    },
+    {
+      "headline": "qualcomms next flagship snapdragon could drop lpddr6 and the memory crunch may be why",
+      "source": "digitaltrends.com",
+      "category": "competitors",
+      "weight": 0.0056,
+      "impact": -0.005
+    },
+    {
+      "headline": "nvidia revenue climbs 103 to 115 8 billion broadcom ai revenue jumps 221 1781834",
       "source": "econotimes.com",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.01028
+      "weight": 0.0055,
+      "impact": -0.01289
     },
     {
-      "headline": "broadcom avgo could be the biggest winner from the shift to custom ai chips 1869342",
-      "source": "insidermonkey.com",
+      "headline": "buying a laptop above %e2%82%b91 lakh heres why snapdragon x2 outpaces intel on ai and battery life.html",
+      "source": "fonearena.com",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.00255
+      "weight": 0.0055,
+      "impact": -0.00488
     },
     {
-      "headline": "tsmc tsm is building a semiconductor moat that rivals may struggle to cross 1869349",
-      "source": "insidermonkey.com",
+      "headline": "chip index jumps 4 7 heading into a busy stretch of earnings 302952754.html",
+      "source": "prnewswire.com",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.01152
+      "weight": 0.0055,
+      "impact": -0.01068
     },
     {
-      "headline": "advanced micro devices shares rise 3 12 remain below nov 12 high 1781228",
-      "source": "econotimes.com",
+      "headline": "202531514 no threat to tsmc before 2028 intel s foundry gap is still huge",
+      "source": "design-reuse.com",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": -0.01066
+      "weight": 0.0055,
+      "impact": -0.00427
     },
     {
-      "headline": "what are ai chips and whats so special about nvidias 3589582",
-      "source": "siasat.com",
-      "category": "competitors",
-      "weight": 0.0022,
-      "impact": 0.00213
+      "headline": "segunda ronda contra la oncocercosis atiende a comunidades indigenas en amazonas",
+      "source": "mpps.gob.ve",
+      "category": "hyperscalers",
+      "weight": 0.0055,
+      "impact": -0.02822
+    },
+    {
+      "headline": "investigan a esposa e hijastros por presunto vinculo con asesinato de exfuncionario del banco de la nacion en amazonas",
+      "source": "peruinforma.com",
+      "category": "hyperscalers",
+      "weight": 0.0054,
+      "impact": -0.03035
     }
   ]
 }
