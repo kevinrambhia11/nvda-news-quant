@@ -1,0 +1,25 @@
+{
+  "generated_at": "2026-12-02T17:03:50",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-02",
+  "model_trained_through": "2026-11-19",
+  "var_notional": 1000000,
+  "horizons": {
+    "1": {
+      "model": "HAR +events",
+      "daily_vol": 0.02507,
+      "annualized_vol": 0.398,
+      "earnings_print_tonight": false,
+      "total_daily_vol": 0.03614,
+      "total_annualized_vol": 0.5737,
+      "var_95": 59454.0,
+      "var_99": 84067.0,
+      "target_vol_weight": 0.523
+    },
+    "5": {
+      "model": "HAR +events",
+      "daily_vol": 0.02571,
+      "annualized_vol": 0.4082
+    }
+  }
+}

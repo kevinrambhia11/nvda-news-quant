@@ -1,0 +1,138 @@
+{
+  "generated_at": "2026-12-02T17:07:19",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-02",
+  "last_close": 156.67,
+  "model_trained_through": "2026-11-24",
+  "gap_context": {
+    "prev_close": 156.67,
+    "latest": 153.2,
+    "gap_pct": -0.0221,
+    "session": "pre-market",
+    "as_of_et": "06:37 ET"
+  },
+  "model_prob_up": 0.5399,
+  "prob_big_move": 0.5269,
+  "big_move_threshold": 0.0199,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.1415,
+  "headline_count": 170,
+  "article_count": 213,
+  "fulltext": {
+    "stories": 170,
+    "read_full": 92,
+    "read_partial": 4,
+    "headline_only": 74,
+    "alt_searches": 12,
+    "elapsed_s": 122.5
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 4,
+  "stocktwits_bears": 6,
+  "advisory_composite": 0.5067,
+  "brain_top_news": [
+    {
+      "headline": "chip stocks just fell more than 10 for a second straight month a first since 2008",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0053,
+      "impact": -0.00861
+    },
+    {
+      "headline": "taiwan semiconductors selloff looks familiar heres what happened last time we said buy the fear",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0052,
+      "impact": -0.01138
+    },
+    {
+      "headline": "taiwan semiconductor will cross 200b in annual revenue before asml reaches 60b making foundry scale the faster cash grow",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0051,
+      "impact": -0.0066
+    },
+    {
+      "headline": "broadcom nasdaq avgo hits three year valuation low as china export risks that haunt nvidia leave it untouched",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0051,
+      "impact": -0.01268
+    },
+    {
+      "headline": "broadcom avgo is officially the 11 stock among hedge funds 1872160",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.005,
+      "impact": -0.01533
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia slips to about $3.6tn as AI worries and Huang controversy weigh - PrimeXBT",
+      "source": "PrimeXBT",
+      "score": -0.964,
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOUpIWU1YU3VzZ3dGZEktX2draDZYTmRRMGdnVWhoNzRxd1FLWFpvYXVFX2hKanBic0RzaW1ZNWx3QzNGbG1mWjQ1cWxyNm5vY21TMVZ3bXAxZjZ0TjVJRDdPemNYUjBVMlF1UmtRa2E4Y2NQTURsYkJtb2ZoWmVwd2lrY1JuV3JjQkZZNGVnVTNWTzk2WElyZWV0ejU?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "primexbt.com"
+    },
+    {
+      "title": "Nasdaq Futures Weaken as Investors Parse Nvidia CEO's Testimony",
+      "source": "finviz",
+      "score": -0.962,
+      "url": "https://www.wsj.com/finance/stocks/nasdaq-futures-weaken-as-investors-parse-nvidia-ceos-testimony-7acfdcf5?mod=wsj_FV",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nvidia (NVDA) Stock Fell Again \u2014 and It's Fallen by 34% Over the Past 3 Months. Is It Finally a Bargain? - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.958,
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPTmk4dUkzdzhiRWlXSDRwMFI4ZDJBS3p0Tkg1MzNmaWJVeW5KcFFOQW1kVDJDRy1tUWc0V3RrRTJMazd1WjBJQS03TEs2eW9qMTJFczBJdVh0aHJ0X1FMZGxxOTNGS0c0cnMwbzdWTlF3N2tuX0tkSzlJdkFaZ0ZzMDhJVzR6NF9TcWJlM0prV1g5RUxQd1BRZA?oc=5",
+      "n_sources": 3,
+      "also_from": [
+        "yahoo_rss"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "S&P 500, Nasdaq Gain On Support From Revival In AI Trade  AMD, NVDA, TSLA, CBRS In Focus",
+      "source": "finviz",
+      "score": 0.925,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-gain-support-225447387.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia to double Israeli workforce in run-up to 2030 ambition",
+      "source": "finviz",
+      "score": 0.919,
+      "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-double-israeli-workforce-run-075127471.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "HPE and Nvidia expand AI agent management and cost visibility tools",
+      "source": "finviz",
+      "score": 0.811,
+      "url": "https://finance.yahoo.com/news/hpe-nvidia-expand-ai-agent-100537721.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}

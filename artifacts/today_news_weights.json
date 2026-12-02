@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-01",
-  "generated_at": "2026-12-01T17:03:23",
+  "entry_day": "2026-12-02",
+  "generated_at": "2026-12-02T17:03:42",
   "articles": [
     {
-      "headline": "s p 500 remains on track for worst month since 2008 as chips rebound 1781723",
+      "headline": "chip stocks just fell more than 10 for a second straight month a first since 2008",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0053,
+      "impact": -0.00861
+    },
+    {
+      "headline": "taiwan semiconductors selloff looks familiar heres what happened last time we said buy the fear",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0052,
+      "impact": -0.01138
+    },
+    {
+      "headline": "taiwan semiconductor will cross 200b in annual revenue before asml reaches 60b making foundry scale the faster cash grow",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0051,
+      "impact": -0.0066
+    },
+    {
+      "headline": "broadcom nasdaq avgo hits three year valuation low as china export risks that haunt nvidia leave it untouched",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0051,
+      "impact": -0.01268
+    },
+    {
+      "headline": "broadcom avgo is officially the 11 stock among hedge funds 1872160",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.005,
+      "impact": -0.01533
+    },
+    {
+      "headline": "follow ray dalio and bridgewaters playbook on broadcom hold core shares buy between 310 325",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.005,
+      "impact": -0.01037
+    },
+    {
+      "headline": "apple 2026 macbook pro m6 amazon holiday deal",
+      "source": "wccftech.com",
+      "category": "hyperscalers",
+      "weight": 0.005,
+      "impact": -0.0204
+    },
+    {
+      "headline": "trump weighs u s government stake in nvidia after intel deal 1782231",
       "source": "econotimes.com",
       "category": "competitors",
-      "weight": 0.0056,
-      "impact": -0.00783
+      "weight": 0.005,
+      "impact": -0.00809
     },
     {
-      "headline": "nvidias share of tsmcs cowos capacity is set to decrease",
-      "source": "technews.tw",
-      "category": "competitors",
-      "weight": 0.0056,
-      "impact": -0.01609
+      "headline": "amazon growth agencies for flat sales 2026 10 compared",
+      "source": "collegian.com",
+      "category": "hyperscalers",
+      "weight": 0.0049,
+      "impact": -0.0247
     },
     {
-      "headline": "chip index jumps 4 7 heading into a busy stretch of earnings",
-      "source": "owensoundsuntimes.com",
-      "category": "competitors",
-      "weight": 0.0056,
-      "impact": -0.01196
-    },
-    {
-      "headline": "qualcomms next flagship snapdragon could drop lpddr6 and the memory crunch may be why",
-      "source": "digitaltrends.com",
-      "category": "competitors",
-      "weight": 0.0056,
-      "impact": -0.005
-    },
-    {
-      "headline": "nvidia revenue climbs 103 to 115 8 billion broadcom ai revenue jumps 221 1781834",
+      "headline": "broadcom shares close at 327 08 ahead of dec 9 results 1782035",
       "source": "econotimes.com",
       "category": "competitors",
-      "weight": 0.0055,
-      "impact": -0.01289
-    },
-    {
-      "headline": "buying a laptop above %e2%82%b91 lakh heres why snapdragon x2 outpaces intel on ai and battery life.html",
-      "source": "fonearena.com",
-      "category": "competitors",
-      "weight": 0.0055,
-      "impact": -0.00488
-    },
-    {
-      "headline": "chip index jumps 4 7 heading into a busy stretch of earnings 302952754.html",
-      "source": "prnewswire.com",
-      "category": "competitors",
-      "weight": 0.0055,
-      "impact": -0.01068
-    },
-    {
-      "headline": "202531514 no threat to tsmc before 2028 intel s foundry gap is still huge",
-      "source": "design-reuse.com",
-      "category": "competitors",
-      "weight": 0.0055,
-      "impact": -0.00427
-    },
-    {
-      "headline": "segunda ronda contra la oncocercosis atiende a comunidades indigenas en amazonas",
-      "source": "mpps.gob.ve",
-      "category": "hyperscalers",
-      "weight": 0.0055,
-      "impact": -0.02822
-    },
-    {
-      "headline": "investigan a esposa e hijastros por presunto vinculo con asesinato de exfuncionario del banco de la nacion en amazonas",
-      "source": "peruinforma.com",
-      "category": "hyperscalers",
-      "weight": 0.0054,
-      "impact": -0.03035
+      "weight": 0.0049,
+      "impact": -0.01257
     }
   ]
 }
