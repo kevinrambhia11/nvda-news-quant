@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-03T17:06:43",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-03",
+  "last_close": 151.72,
+  "model_trained_through": "2026-11-24",
+  "gap_context": {
+    "prev_close": 151.72,
+    "latest": 147.25,
+    "gap_pct": -0.0295,
+    "session": "pre-market",
+    "as_of_et": "06:36 ET"
+  },
+  "model_prob_up": 0.5399,
+  "prob_big_move": 0.5017,
+  "big_move_threshold": 0.0199,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.15,
+  "headline_count": 136,
+  "article_count": 186,
+  "fulltext": {
+    "stories": 136,
+    "read_full": 84,
+    "read_partial": 5,
+    "headline_only": 47,
+    "alt_searches": 12,
+    "elapsed_s": 123.7
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 0,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5054,
+  "brain_top_news": [
+    {
+      "headline": "taiwan semiconductor is up 24 this year but its lagging behind intel and amd could tsm stock catch up and hit 500 in 202",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.006,
+      "impact": -0.00306
+    },
+    {
+      "headline": "broadcom is building openais secret answer to nvidia so i cant stop buying",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.006,
+      "impact": -0.013
+    },
+    {
+      "headline": "134138 tencent alibaba bytedance to shift nvidia budgets to domestic chips",
+      "source": "chinatechnews.com",
+      "category": "competitors",
+      "weight": 0.0059,
+      "impact": -0.00883
+    },
+    {
+      "headline": "supply bottlenecks not weak demand are capping qualcomms nasdaq qcom 5 billion data center target",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0058,
+      "impact": -0.00719
+    },
+    {
+      "headline": "chinas tech giants redirect 2027 chip budgets home deepseek proves huawei can pay bills",
+      "source": "zerohedge.com",
+      "category": "competitors",
+      "weight": 0.0058,
+      "impact": -0.00166
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Stock Market Today: Dow Jumps 300 Points As Nvidia Slides; Salesforce Slumps On Weak Outlook (Live Coverage)",
+      "source": "finviz",
+      "score": -0.97,
+      "url": "https://www.investors.com/market-trend/stock-market-today/dow-jones-sp500-nasdaq-nvidia-ceo-huang-okta-credo-marvell-earnings?mod=IBD_FV",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "TSMC Stocks Slide 2.62% as China Curbs and Nvidia Scrutiny Rattle Chips",
+      "source": "yahoo_rss",
+      "score": -0.968,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/tsmc-stocks-slide-2-62-112150655.html?.tsrc=rss",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia server buyers reportedly face eight-week-plus delays as shipments halt for compliance rechecks",
+      "source": "finviz",
+      "score": -0.967,
+      "url": "https://www.digitimes.com/news/a20261203VL222/nvidia-jensen-huang-shipments-chips-nikkei.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Anthropic Gains 5.9% as NVIDIA's Israel AI Factory Deal Lifts Partners - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "score": 0.941,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPNVc3OWU5T0lnNkE1NzlEOVowdEg2bE1fQXRQOE11blpNOFlSUHFoYnNLOVVvdUxFZjdKcDNZTTFHTk40al9reVhwWUlpQ29FdVhvNG4tZ2ROazBHeVlMdUJFbE90ME42UXR4VE4xMnE2MXAwd1JKNWFUQVBORWd1YlRJcFREYjRUVm1Pa281d0lQdw?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "partial",
+      "read_from": "247wallst.com"
+    },
+    {
+      "title": "Cerebras shares surge on Nvidia tie-up to speed up AI agents - Reuters",
+      "source": "Reuters",
+      "score": 0.751,
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNdWhTVndmN2t5SnRKeUtxTjd5SlVfbDFBMUZ6ejYyVjlYcUpZMnBqMnJzM0EwbF9fa2dCamt2NTY3ZXgxNFJHMk1HMjVlclBLeDR1MEhEMFlSSmFMSDdQVG5IYnN4eWs3aUNFQ3NlcVlJRng5U2hzZVVLMFVmcE9qc3BnRC04MndTNzlQRl9xdDR1Sm5qYjZfMi04bmdsTVU?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "China may learn to embrace its forced Nvidia detox - Breakingviews",
+      "source": "Breakingviews",
+      "score": 0.687,
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczFvR01lQVk2Q01aSUJaR19fcUQxNW9WRlRiaDRiSm12a3ZQRjB0RTZwZkgtRmllbEZSRk9mYmRCUHV1MzBkdUZjQTRaQ1daZFAwNUVGVEpFZUxlMFRmRGg1bURKd0tZeWRZM2lnU2hmUzdqX3lFdDZlYlloNk1BblNsOFA4OU1RSmxXeXZhQWl2bFZhZ3NBX2o1TXR5cTNHYVlpUVd6SnA3UQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ]
+}

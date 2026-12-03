@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-02",
-  "generated_at": "2026-12-02T17:03:42",
+  "entry_day": "2026-12-03",
+  "generated_at": "2026-12-03T17:03:17",
   "articles": [
     {
-      "headline": "chip stocks just fell more than 10 for a second straight month a first since 2008",
+      "headline": "taiwan semiconductor is up 24 this year but its lagging behind intel and amd could tsm stock catch up and hit 500 in 202",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0053,
-      "impact": -0.00861
+      "weight": 0.006,
+      "impact": -0.00306
     },
     {
-      "headline": "taiwan semiconductors selloff looks familiar heres what happened last time we said buy the fear",
+      "headline": "broadcom is building openais secret answer to nvidia so i cant stop buying",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0052,
-      "impact": -0.01138
+      "weight": 0.006,
+      "impact": -0.013
     },
     {
-      "headline": "taiwan semiconductor will cross 200b in annual revenue before asml reaches 60b making foundry scale the faster cash grow",
-      "source": "247wallst.com",
+      "headline": "134138 tencent alibaba bytedance to shift nvidia budgets to domestic chips",
+      "source": "chinatechnews.com",
       "category": "competitors",
-      "weight": 0.0051,
-      "impact": -0.0066
+      "weight": 0.0059,
+      "impact": -0.00883
     },
     {
-      "headline": "broadcom nasdaq avgo hits three year valuation low as china export risks that haunt nvidia leave it untouched",
+      "headline": "supply bottlenecks not weak demand are capping qualcomms nasdaq qcom 5 billion data center target",
       "source": "foreignpolicyjournal.com",
       "category": "competitors",
-      "weight": 0.0051,
-      "impact": -0.01268
+      "weight": 0.0058,
+      "impact": -0.00719
     },
     {
-      "headline": "broadcom avgo is officially the 11 stock among hedge funds 1872160",
-      "source": "insidermonkey.com",
+      "headline": "chinas tech giants redirect 2027 chip budgets home deepseek proves huawei can pay bills",
+      "source": "zerohedge.com",
       "category": "competitors",
-      "weight": 0.005,
-      "impact": -0.01533
+      "weight": 0.0058,
+      "impact": -0.00166
     },
     {
-      "headline": "follow ray dalio and bridgewaters playbook on broadcom hold core shares buy between 310 325",
-      "source": "247wallst.com",
+      "headline": "trump could build bipartisan support for expanding american chip production to counter china",
+      "source": "breitbart.com",
       "category": "competitors",
-      "weight": 0.005,
-      "impact": -0.01037
+      "weight": 0.0058,
+      "impact": -0.00243
     },
     {
-      "headline": "apple 2026 macbook pro m6 amazon holiday deal",
-      "source": "wccftech.com",
+      "headline": "nvidia amd back riverlane quantum error correction mints a 1 2 billion unicorn",
+      "source": "technews.tw",
+      "category": "competitors",
+      "weight": 0.0058,
+      "impact": -0.00958
+    },
+    {
+      "headline": "broadcom stock just fell 4 094301000.html",
+      "source": "aol.com",
+      "category": "competitors",
+      "weight": 0.0058,
+      "impact": -0.00874
+    },
+    {
+      "headline": "el nino amazon wildfires",
+      "source": "mercurynews.com",
       "category": "hyperscalers",
-      "weight": 0.005,
-      "impact": -0.0204
+      "weight": 0.0058,
+      "impact": -0.0171
     },
     {
-      "headline": "trump weighs u s government stake in nvidia after intel deal 1782231",
+      "headline": "hpe among first to ship amd helios racks globally with juniper networking 1782522",
       "source": "econotimes.com",
       "category": "competitors",
-      "weight": 0.005,
-      "impact": -0.00809
-    },
-    {
-      "headline": "amazon growth agencies for flat sales 2026 10 compared",
-      "source": "collegian.com",
-      "category": "hyperscalers",
-      "weight": 0.0049,
-      "impact": -0.0247
-    },
-    {
-      "headline": "broadcom shares close at 327 08 ahead of dec 9 results 1782035",
-      "source": "econotimes.com",
-      "category": "competitors",
-      "weight": 0.0049,
-      "impact": -0.01257
+      "weight": 0.0058,
+      "impact": -0.01101
     }
   ]
 }
