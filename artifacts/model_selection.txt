@@ -1,20 +1,20 @@
 ==================================================================
   Direction model - candidate selection (walk-forward OOS)
-  selection window: 2019-05-23 -> 2023-08-31  |  holdout: 2023-09-01 -> 2026-11-24
+  selection window: 2019-05-23 -> 2023-08-31  |  holdout: 2023-09-01 -> 2026-12-02
   judged on CLEAN window 2021-12-14 -> 2023-08-31 (nested news scorers trained < 2021-12-14)
   news2 / news2-decay / newsnet rows are EXPLORATORY second-use on a spent holdout - the live paper trail is the verdict
 ==================================================================
   candidate            Sharpe  +-SE     AUC    acc   expo
-  GBM deep + vol         0.05  0.76   0.503  0.494  47.1%
-  GBM deep + events      0.42  0.76   0.497  0.492  52.0%
-  GBM base + events      0.66  0.76   0.509  0.499  49.9%
-  GBM deep rolling-3y    0.18  0.76   0.480  0.462  44.3%
-  GBM deep calibrated    0.78  0.77   0.490  0.508  86.1%
-  GBM deep + cross       0.33  0.76   0.502  0.494  52.2%
-  GBM deep + news2       0.33  0.76   0.485  0.503  48.3%
-  GBM deep + news2-decay   0.34  0.76   0.496  0.510  43.6%
-  GBM deep + newsnet     0.56  0.76   0.500  0.510  44.8%
+  GBM deep + vol         0.53  0.76   0.509  0.510  45.9%
+  GBM deep + events      0.41  0.76   0.503  0.501  49.2%
+  GBM base + events      0.62  0.76   0.500  0.497  50.1%
+  GBM deep rolling-3y    0.26  0.76   0.463  0.462  44.1%
+  GBM deep calibrated    1.15  0.77   0.471  0.508  95.4%
+  GBM deep + cross       0.33  0.76   0.505  0.499  51.7%
+  GBM deep + news2       0.31  0.76   0.482  0.503  45.7%
+  GBM deep + news2-decay   0.62  0.76   0.498  0.506  44.8%
+  GBM deep + newsnet     0.55  0.76   0.486  0.501  42.0%
 ------------------------------------------------------------------
   WINNER (by clean-window Sharpe): GBM deep calibrated
-  Untouched holdout: Sharpe 0.79 (buy&hold 0.91) | AUC 0.485 | acc 0.546 | exposure 91.2%
+  Untouched holdout: Sharpe 1.02 (buy&hold 0.92) | AUC 0.528 | acc 0.548 | exposure 96.1%
 ==================================================================

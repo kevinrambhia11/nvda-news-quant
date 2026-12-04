@@ -1,15 +1,15 @@
 ==============================================================
   NVDA news-sentiment strategy - out-of-sample backtest
-  2019-05-23 -> 2026-11-24  (1888 trading days, 7.5 years)
+  2019-05-23 -> 2026-12-02  (1893 trading days, 7.5 years)
 ==============================================================
                                 Strategy    Buy & hold
-  Total return                  1810.6%      3786.9%
-  CAGR                            48.3%        63.0%
-  Ann. volatility                 49.4%        52.1%
-  Sharpe (rf=0)                    1.04         1.20
-  Max drawdown                   -69.3%       -67.2%
+  Total return                  4212.5%      3850.2%
+  CAGR                            65.1%        63.1%
+  Ann. volatility                 49.8%        52.1%
+  Sharpe (rf=0)                    1.25         1.20
+  Max drawdown                   -55.3%       -67.2%
 --------------------------------------------------------------
-  Market exposure:    89.1% of days
+  Market exposure:    92.0% of days
   Hit rate (active):  54.8%
   Position changes:   71 (cost 0.05% per change)
 ==============================================================

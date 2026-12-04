@@ -1,76 +1,76 @@
 {
   "entry_day": "2026-12-03",
-  "generated_at": "2026-12-03T17:03:17",
+  "generated_at": "2026-12-04T16:25:54",
   "articles": [
-    {
-      "headline": "taiwan semiconductor is up 24 this year but its lagging behind intel and amd could tsm stock catch up and hit 500 in 202",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.006,
-      "impact": -0.00306
-    },
     {
       "headline": "broadcom is building openais secret answer to nvidia so i cant stop buying",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.006,
-      "impact": -0.013
+      "weight": 0.0079,
+      "impact": -0.00729
+    },
+    {
+      "headline": "taiwan semiconductor is up 24 this year but its lagging behind intel and amd could tsm stock catch up and hit 500 in 202",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0077,
+      "impact": -0.00262
     },
     {
       "headline": "134138 tencent alibaba bytedance to shift nvidia budgets to domestic chips",
       "source": "chinatechnews.com",
       "category": "competitors",
-      "weight": 0.0059,
-      "impact": -0.00883
-    },
-    {
-      "headline": "supply bottlenecks not weak demand are capping qualcomms nasdaq qcom 5 billion data center target",
-      "source": "foreignpolicyjournal.com",
-      "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.00719
-    },
-    {
-      "headline": "chinas tech giants redirect 2027 chip budgets home deepseek proves huawei can pay bills",
-      "source": "zerohedge.com",
-      "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.00166
+      "weight": 0.0073,
+      "impact": -0.00084
     },
     {
       "headline": "trump could build bipartisan support for expanding american chip production to counter china",
       "source": "breitbart.com",
       "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.00243
+      "weight": 0.0072,
+      "impact": 1e-05
     },
     {
-      "headline": "nvidia amd back riverlane quantum error correction mints a 1 2 billion unicorn",
-      "source": "technews.tw",
+      "headline": "supply bottlenecks not weak demand are capping qualcomms nasdaq qcom 5 billion data center target",
+      "source": "foreignpolicyjournal.com",
       "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.00958
+      "weight": 0.0071,
+      "impact": 0.00503
     },
     {
-      "headline": "broadcom stock just fell 4 094301000.html",
-      "source": "aol.com",
+      "headline": "hp e qualcomm lancam notebooks com ia no dispositivo e bateria de ate 33 horas no brasil.ghtml",
+      "source": "globo.com",
       "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.00874
+      "weight": 0.0069,
+      "impact": 0.01874
     },
     {
-      "headline": "el nino amazon wildfires",
-      "source": "mercurynews.com",
+      "headline": "hp e qualcomm apostam em ai pcs que nao dependem da nuvem",
+      "source": "telesintese.com.br",
+      "category": "competitors",
+      "weight": 0.0069,
+      "impact": -0.00067
+    },
+    {
+      "headline": "nvidia expands us manufacturing with tsmc foxconn wistron targets over 300000 jobs20261202131959",
+      "source": "aninews.in",
+      "category": "competitors",
+      "weight": 0.0069,
+      "impact": 0.01289
+    },
+    {
+      "headline": "sonatus collaborates with qualcomm on new categories of in vehicle ai use cases on the snapdragon cockpit elite platform",
+      "source": "ai-online.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.00944
+    },
+    {
+      "headline": "microsoft directstorage 1 4 officially launches promising smaller pc games with up to 50 smaller compressed texture asse",
+      "source": "wccftech.com",
       "category": "hyperscalers",
-      "weight": 0.0058,
-      "impact": -0.0171
-    },
-    {
-      "headline": "hpe among first to ship amd helios racks globally with juniper networking 1782522",
-      "source": "econotimes.com",
-      "category": "competitors",
-      "weight": 0.0058,
-      "impact": -0.01101
+      "weight": 0.0068,
+      "impact": -0.01968
     }
   ]
 }
