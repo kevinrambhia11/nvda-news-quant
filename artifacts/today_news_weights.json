@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-03",
-  "generated_at": "2026-12-04T16:25:54",
+  "entry_day": "2026-12-07",
+  "generated_at": "2026-12-07T17:08:29",
   "articles": [
     {
-      "headline": "broadcom is building openais secret answer to nvidia so i cant stop buying",
+      "headline": "chip stocks plunge as the sox falls 6 4 a day after topping 10000",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0079,
-      "impact": -0.00729
+      "weight": 0.0027,
+      "impact": -0.00853
     },
     {
-      "headline": "taiwan semiconductor is up 24 this year but its lagging behind intel and amd could tsm stock catch up and hit 500 in 202",
-      "source": "247wallst.com",
+      "headline": "geforce rtx 5090 price drops by up to 14 9 in a single month amazon",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": 4e-05
+    },
+    {
+      "headline": "nvidia reviews taiwan chip shipments after advanced ai chips surface in china despite us curbs 14096691.html",
+      "source": "moneycontrol.com",
       "category": "competitors",
-      "weight": 0.0077,
-      "impact": -0.00262
+      "weight": 0.0026,
+      "impact": 0.00069
     },
     {
-      "headline": "134138 tencent alibaba bytedance to shift nvidia budgets to domestic chips",
-      "source": "chinatechnews.com",
+      "headline": "howard lutnick senate testimony nvidia jensen huang chip smuggling 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": -0.01739
+    },
+    {
+      "headline": "327435 us stocks lose nearly 1 trillion as nvidia amd and broadcom plunge on openai revenue concerns",
+      "source": "crowdfundinsider.com",
       "category": "competitors",
-      "weight": 0.0073,
-      "impact": -0.00084
+      "weight": 0.0025,
+      "impact": -0.00246
     },
     {
-      "headline": "trump could build bipartisan support for expanding american chip production to counter china",
-      "source": "breitbart.com",
+      "headline": "taiwan chip giants us factory in the spotlight amid global ai contest",
+      "source": "westhawaiitoday.com",
       "category": "competitors",
-      "weight": 0.0072,
-      "impact": 1e-05
+      "weight": 0.0025,
+      "impact": 0.00747
     },
     {
-      "headline": "supply bottlenecks not weak demand are capping qualcomms nasdaq qcom 5 billion data center target",
+      "headline": "qualcomm acquires ganzin eye tracking taiwan",
+      "source": "bnext.com.tw",
+      "category": "competitors",
+      "weight": 0.0025,
+      "impact": -0.00416
+    },
+    {
+      "headline": "free cash flow backs dividend growth at accenture nyse acn qualcomm nasdaq qcom and microsoft nasdaq msft into 2027",
       "source": "foreignpolicyjournal.com",
       "category": "competitors",
-      "weight": 0.0071,
-      "impact": 0.00503
+      "weight": 0.0025,
+      "impact": 0.00072
     },
     {
-      "headline": "hp e qualcomm lancam notebooks com ia no dispositivo e bateria de ate 33 horas no brasil.ghtml",
-      "source": "globo.com",
+      "headline": "amd pursues neural rendering alongside wider radeon support",
+      "source": "thearabianpost.com",
       "category": "competitors",
-      "weight": 0.0069,
-      "impact": 0.01874
+      "weight": 0.0024,
+      "impact": 0.00518
     },
     {
-      "headline": "hp e qualcomm apostam em ai pcs que nao dependem da nuvem",
-      "source": "telesintese.com.br",
-      "category": "competitors",
-      "weight": 0.0069,
-      "impact": -0.00067
-    },
-    {
-      "headline": "nvidia expands us manufacturing with tsmc foxconn wistron targets over 300000 jobs20261202131959",
-      "source": "aninews.in",
-      "category": "competitors",
-      "weight": 0.0069,
-      "impact": 0.01289
-    },
-    {
-      "headline": "sonatus collaborates with qualcomm on new categories of in vehicle ai use cases on the snapdragon cockpit elite platform",
-      "source": "ai-online.com",
-      "category": "competitors",
-      "weight": 0.0068,
-      "impact": 0.00944
-    },
-    {
-      "headline": "microsoft directstorage 1 4 officially launches promising smaller pc games with up to 50 smaller compressed texture asse",
+      "headline": "geforce rtx 5090 price drops by up to 14 9 in a single month amazon",
       "source": "wccftech.com",
       "category": "hyperscalers",
-      "weight": 0.0068,
-      "impact": -0.01968
+      "weight": 0.0024,
+      "impact": -0.0268
     }
   ]
 }

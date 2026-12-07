@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-07T17:12:22",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-07",
+  "last_close": 138.81,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 138.81,
+    "latest": 133.29,
+    "gap_pct": -0.0398,
+    "session": "pre-market",
+    "as_of_et": "06:42 ET"
+  },
+  "model_prob_up": 0.5428,
+  "prob_big_move": 0.5259,
+  "big_move_threshold": 0.0203,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.3134,
+  "headline_count": 146,
+  "article_count": 177,
+  "fulltext": {
+    "stories": 146,
+    "read_full": 87,
+    "read_partial": 3,
+    "headline_only": 56,
+    "alt_searches": 12,
+    "elapsed_s": 124.0
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 0,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.4829,
+  "brain_top_news": [
+    {
+      "headline": "chip stocks plunge as the sox falls 6 4 a day after topping 10000",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0027,
+      "impact": -0.00853
+    },
+    {
+      "headline": "geforce rtx 5090 price drops by up to 14 9 in a single month amazon",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": 4e-05
+    },
+    {
+      "headline": "nvidia reviews taiwan chip shipments after advanced ai chips surface in china despite us curbs 14096691.html",
+      "source": "moneycontrol.com",
+      "category": "competitors",
+      "weight": 0.0026,
+      "impact": 0.00069
+    },
+    {
+      "headline": "howard lutnick senate testimony nvidia jensen huang chip smuggling 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": -0.01739
+    },
+    {
+      "headline": "327435 us stocks lose nearly 1 trillion as nvidia amd and broadcom plunge on openai revenue concerns",
+      "source": "crowdfundinsider.com",
+      "category": "competitors",
+      "weight": 0.0025,
+      "impact": -0.00246
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia\u2019s stock falls further as 10-Q filing is delayed due to \u2018material weaknesses\u2019 in its protocols - MarketWatch",
+      "source": "MarketWatch",
+      "score": -0.973,
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObHhUVGM5TExmaWp6VWJGSG8zdDdpc0FkS0xHaDRVSUgyWE02bVNfLXJtVkhhb094T3BmYzV1Q0FidFJ4R1JQSW9iNHp1LTRGNURpT0NaOThTczU0MHBFMlJKNC1ZZ3NwYmEzdzR6TG5uOHVFUGszbjBQR3gtTW5aNkhOUDBib2JRSXliRFZySndBeFpmcTBtYmVvWXozODdfbVZzRW9SZ3prSmUxOVNLQThWSVVLa2F4QjBSUFI2d0x4UQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Taiwan stocks slide as Nvidia reviews shipments, AI outlook weakens",
+      "source": "finviz",
+      "score": -0.972,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-stocks-slide-nvidia-reviews-062338674.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia Stock Plummets on Report It Is Delaying Its 10-Q - Barron's",
+      "source": "google_news",
+      "score": -0.968,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5IQW9ZSnJ2ZG1pZVNJdVlBdVM1SW9HLVFNXzRldGVSaTQySjJHM0V2R0ZwM09kRXJJNlRzdDVUSGtGN0IwX25FcFd3Yjl2VHl0UElvcFdIMThyTjVBeU1BUmcxeGtEOFo3bmw3VS1aX1hHdG9QdU5KZ3ZIcXpHQQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Nvidia teams with Cerebras again to defend AI inference market",
+      "source": "finviz",
+      "score": 0.816,
+      "url": "https://www.digitimes.com/news/a20261204PD228/nvidia-cerebras-ai-inference-market-partnership.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Elon Musk Calls SpaceXs GPU Rental Offers Eye-Wateringly High  Heres What CRWV And NBIS Are Charging",
+      "source": "finviz",
+      "score": 0.589,
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-calls-spacex-gpu-015357851.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Goldman loves Nvidia. But don't expect the stock to beat its peers anytime soon. - Yahoo Finance",
+      "source": "google_news",
+      "score": 0.466,
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPZXdsSGViUTZsQXhxSm9FR0R2bGVqVFREeFRmT1dnMWQ0c2p0YUloZXE3RFFhM1Z6aHplY05KTV9SODcyemtIMzQ4REFqYS13N2dFVjZHYWV4VUhlbEVvaFFoSWNiLW5MX2had19ZaDlPcWJXS2VIRUVmbUdWQmhNcGNfYXdtQ1RiaHBfZV9aZEVPSGpHQ0VaNlZJdEc1UHA1aTlfaDFDRFo1bC02T09zT0Z3UFRrSHhLMS1UOHNzZDkybmNPVEYyZGQ5dlFrdWs?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}
