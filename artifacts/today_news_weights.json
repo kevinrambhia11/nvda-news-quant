@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-07",
-  "generated_at": "2026-12-07T17:08:29",
+  "entry_day": "2026-12-08",
+  "generated_at": "2026-12-08T17:04:03",
   "articles": [
     {
-      "headline": "chip stocks plunge as the sox falls 6 4 a day after topping 10000",
+      "headline": "community colleges semiconductor training chipmaking technology jobs labor shortage industry 20261206.html",
+      "source": "inquirer.com",
+      "category": "competitors",
+      "weight": 0.0089,
+      "impact": 0.01235
+    },
+    {
+      "headline": "tsmc 100 billion arizona expansion",
+      "source": "valuewalk.com",
+      "category": "competitors",
+      "weight": 0.008,
+      "impact": 0.01015
+    },
+    {
+      "headline": "taiwan semiconductor vs broadcom one bottleneck separates foundry scale from custom ai chips",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0027,
-      "impact": -0.00853
+      "weight": 0.0079,
+      "impact": 0.00487
     },
     {
-      "headline": "geforce rtx 5090 price drops by up to 14 9 in a single month amazon",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.0026,
-      "impact": 4e-05
-    },
-    {
-      "headline": "nvidia reviews taiwan chip shipments after advanced ai chips surface in china despite us curbs 14096691.html",
+      "headline": "taiwan stocks tumble 5 as nvidia reviews chip shipments 14097352.html",
       "source": "moneycontrol.com",
       "category": "competitors",
-      "weight": 0.0026,
-      "impact": 0.00069
+      "weight": 0.007,
+      "impact": -0.00245
     },
     {
-      "headline": "howard lutnick senate testimony nvidia jensen huang chip smuggling 2026 12",
-      "source": "businessinsider.com",
-      "category": "nvda",
-      "weight": 0.0026,
-      "impact": -0.01739
-    },
-    {
-      "headline": "327435 us stocks lose nearly 1 trillion as nvidia amd and broadcom plunge on openai revenue concerns",
-      "source": "crowdfundinsider.com",
+      "headline": "taiwan stock market crashes 5 as nvidia reviews chip shipments over us regulatory compliance",
+      "source": "freepressjournal.in",
       "category": "competitors",
-      "weight": 0.0025,
-      "impact": -0.00246
+      "weight": 0.007,
+      "impact": -0.00562
     },
     {
-      "headline": "taiwan chip giants us factory in the spotlight amid global ai contest",
-      "source": "westhawaiitoday.com",
+      "headline": "trump breaks ground on arizona chip plant",
+      "source": "wmal.com",
       "category": "competitors",
-      "weight": 0.0025,
-      "impact": 0.00747
+      "weight": 0.0069,
+      "impact": -0.00091
     },
     {
-      "headline": "qualcomm acquires ganzin eye tracking taiwan",
-      "source": "bnext.com.tw",
+      "headline": "us dependence on taiwan chips continues",
+      "source": "shafaqna.com",
       "category": "competitors",
-      "weight": 0.0025,
-      "impact": -0.00416
+      "weight": 0.0069,
+      "impact": -0.00324
     },
     {
-      "headline": "free cash flow backs dividend growth at accenture nyse acn qualcomm nasdaq qcom and microsoft nasdaq msft into 2027",
-      "source": "foreignpolicyjournal.com",
+      "headline": "tsmc sony joint venture qualcomm orsted investment taiwan.html",
+      "source": "digitimes.com",
       "category": "competitors",
-      "weight": 0.0025,
-      "impact": 0.00072
+      "weight": 0.0068,
+      "impact": -0.00545
     },
     {
-      "headline": "amd pursues neural rendering alongside wider radeon support",
-      "source": "thearabianpost.com",
+      "headline": "nnected car news sonatus qualcomm novelis hyundai averna pixelwerks aws designworks ibt idemia covestro desay sv",
+      "source": "autoconnectedcar.com",
       "category": "competitors",
-      "weight": 0.0024,
-      "impact": 0.00518
+      "weight": 0.0067,
+      "impact": 0.01379
     },
     {
-      "headline": "geforce rtx 5090 price drops by up to 14 9 in a single month amazon",
-      "source": "wccftech.com",
-      "category": "hyperscalers",
-      "weight": 0.0024,
-      "impact": -0.0268
+      "headline": "can tsmc tsm keep ai growth ahead of its rising investment bill 1874990",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": -6e-05
     }
   ]
 }
