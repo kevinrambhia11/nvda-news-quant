@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-09T17:07:23",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-09",
+  "last_close": 129.86,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 129.86,
+    "latest": 129.06,
+    "gap_pct": -0.0062,
+    "session": "pre-market",
+    "as_of_et": "06:37 ET"
+  },
+  "model_prob_up": 0.542,
+  "prob_big_move": 0.6333,
+  "big_move_threshold": 0.0202,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.2457,
+  "headline_count": 171,
+  "article_count": 212,
+  "fulltext": {
+    "stories": 171,
+    "read_full": 95,
+    "read_partial": 5,
+    "headline_only": 71,
+    "alt_searches": 12,
+    "elapsed_s": 103.1
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 5,
+  "stocktwits_bears": 5,
+  "advisory_composite": 0.4925,
+  "brain_top_news": [
+    {
+      "headline": "the ai boom has a billion dollar backbone taiwan semiconductor",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0083,
+      "impact": 0.00252
+    },
+    {
+      "headline": "tecto amplia data centers e qualcomm mira inferencia de ia",
+      "source": "telesintese.com.br",
+      "category": "competitors",
+      "weight": 0.0077,
+      "impact": -0.00256
+    },
+    {
+      "headline": "broadcom nasdaq avgo eyes 94 revenue surge as nvidias huang faces congressional scrutiny and a filing deadline",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0076,
+      "impact": 0.01052
+    },
+    {
+      "headline": "advanced micro devices vs arm 203702000.html",
+      "source": "aol.com",
+      "category": "competitors",
+      "weight": 0.0074,
+      "impact": 0.00998
+    },
+    {
+      "headline": "amd is under scrutiny over china but analysts say its not another nvidia",
+      "source": "technews.tw",
+      "category": "competitors",
+      "weight": 0.0074,
+      "impact": 0.00446
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.97,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing - BBC",
+      "source": "BBC",
+      "score": -0.968,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45S3lPSW5tbndBLWdoLWdZOXQ1cl9aTUhDMXU5aHhhM25vd2V2YUkxcG9Rbk43N213OWdqZzh4SXpiX08zRzBsb2xZYjRTaVc1V0dQZ3RpUVhIb00?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.bbc.com"
+    },
+    {
+      "title": "NVIDIA stock slide worsens even as Vice President Vance supports Huang - NBC News",
+      "source": "google_news",
+      "score": -0.965,
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQekVJQmxpQlRnZ0FpOUFybE1zQ1pvWUMxWU40YWxubTJwVjE4NDN0b3hEclQ5YmxEWXhTWWswVFJ6Q1RuV2FPeUJqdUtETGlzTU5wY0h5VVR1SjFMVmphemZNLUIzQ28xSzBXdlBWOXBNNTRtN3ZuMlVlQW1kR19pOGpqZXhVR3pmNGFwam9JV1FkQjd2N1JHTGdVOXhxUjFJSnRVSlNDbDdYQThBRGhMWEVPQW5UNk9sRC1EdzBaX3B6VE9O?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "partial",
+      "read_from": "www.nbcnews.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "NVDA Stock Could Follow Apples Playbook, Gene Munster Says  Even 85% Sales Growth May Not Ease 2028 Fears",
+      "source": "finviz",
+      "score": 0.923,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-stock-could-apple-playbook-072649981.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "NOK Stock Eyes Third Straight Annual Gain: Nokia Connects The Dots On AI-Native Networks With Nvidia, SK Telecom",
+      "source": "finviz",
+      "score": 0.815,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nok-stock-eyes-third-straight-091940656.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia\u2019s stock is \u2018a political target,\u2019 claims analyst \u2014 and it\u2019s given back nearly all the gains since Huang\u2019s return - MarketWatch",
+      "source": "MarketWatch",
+      "score": 0.775,
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNOGRqYnYxVHpQU25URlRvYWE3czNVdWhyeHFlSkt6VE0tRFBVMjdORFdvUVNOLXhocmxzSlhXeVgyb3gyR0hHN2pfcnNXOG52NDBnQjJLZkw2d1MxME53bXRTSEIybHZ0cEhaazdKR0pfemJZa0Fuajg2V3N1akhodGdtQW1fZXZ6R1JIbnpJYWJJNmhZVTgxX1JEYlA1Y1lhX0U2M1JiSzNlcnNSeHVmSHBveUpudDVyS2Z4VElfTU44eEZUUVhTS19UTXVlUl9KSzdWRTNfVDhpRExCR1l4U1p5cHFvM05D?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ]
+}
