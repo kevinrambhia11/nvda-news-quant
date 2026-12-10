@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-10T18:34:22",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-10",
+  "last_close": 132.82,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 132.82,
+    "latest": 132.6,
+    "gap_pct": -0.0017,
+    "session": "pre-market",
+    "as_of_et": "08:04 ET"
+  },
+  "model_prob_up": 0.5331,
+  "prob_big_move": 0.5259,
+  "big_move_threshold": 0.0202,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.2612,
+  "headline_count": 167,
+  "article_count": 201,
+  "fulltext": {
+    "stories": 167,
+    "read_full": 77,
+    "read_partial": 6,
+    "headline_only": 84,
+    "alt_searches": 12,
+    "elapsed_s": 178.1
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 7,
+  "stocktwits_bears": 6,
+  "advisory_composite": 0.484,
+  "brain_top_news": [
+    {
+      "headline": "intel core ultra 9 4950k obtains up to 13 percent lead over 285k 9950x",
+      "source": "wccftech.com",
+      "category": "competitors",
+      "weight": 0.0084,
+      "impact": 0.00259
+    },
+    {
+      "headline": "why a 25 performance jump from a0 to b0 has a chip veteran doubting openais jalapeno spin",
+      "source": "wccftech.com",
+      "category": "competitors",
+      "weight": 0.0083,
+      "impact": 0.01131
+    },
+    {
+      "headline": "south korean trade minister says us chip investment decisions should be left to firms",
+      "source": "thestar.com.my",
+      "category": "competitors",
+      "weight": 0.0072,
+      "impact": -0.00209
+    },
+    {
+      "headline": "live forget beating estimates will broadcoms q4 earnings tonight show it can overcome ais headwinds",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.007,
+      "impact": -0.00213
+    },
+    {
+      "headline": "advanced micro devices amd a data center pivot with weak gaming and client sales 1876032",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.0069,
+      "impact": -0.00049
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia stock leads chip sector lower as Micron gets a downgrade - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.97,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcEdETFVqbnRSOG1HV3VoejA5TjZFMkFucm5qejNhb1FQdWZINFBUUm1EUFVIWGZFX1pQV3o5elg0OE1ReGtXVlFNWjQ0RDAtSGpLNU5Za2ZOblEzM1F2UjZkLWk3SE1Ea3FoYlg1VnRWeTlMdzl4VFE1OEgwMmM4cUYzOTNka0Y5Y0ZqUlhjbmtNaFcyUlk0cjN4QmdDWG4tQXZVUmNRYUZuOFBlVldpSQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing - BBC",
+      "source": "BBC",
+      "score": -0.968,
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45S3lPSW5tbndBLWdoLWdZOXQ1cl9aTUhDMXU5aHhhM25vd2V2YUkxcG9Rbk43N213OWdqZzh4SXpiX08zRzBsb2xZYjRTaVc1V0dQZ3RpUVhIb00?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.bbc.com"
+    },
+    {
+      "title": "Nvidia Shares Trade Near Flat as Delayed Quarterly Filing Discloses Potential Export-Control Fines and Financing Risks",
+      "source": "finviz",
+      "score": -0.968,
+      "url": "/news/432103/nvidia-shares-trade-near-flat-as-delayed-quarterly-filing-discloses-potential-export-control-fines-and-financing-risks",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+      "source": "yahoo_rss",
+      "score": 0.833,
+      "url": "https://finance.yahoo.com/technology/ai/articles/tsmc-sales-jump-nearly-64-111047840.html?.tsrc=rss",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia Shares Rise as Investors Embrace Extended Trading - WSJ",
+      "source": "google_news",
+      "score": 0.542,
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzlfR2UyZWgyM1k0UWxDQUJLamdtZEZRYVJDSHI0M1hvVjA1cmdFLXNCWm9CMzg3NXY1NU4wbjdoVEllbnF6TEl3SnQ4UUo0dThWUDFudlhvTTZLdHdmcVlaN0Z4R0EzOExDdkRGT3hqSnA2dE9aaXJ5NVB5aFptZnk3ZFJ6WVR5STlKRTBFYk4zWDBJMWVkYUpDNkVnSE02V1E?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Billionaire Ray Dalio Trimmed Nvidia During the Sell-Off. Here's the AI Stock His Firm Bought Instead. - The Motley Fool",
+      "source": "google_news",
+      "score": 0.46,
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOX2lBdnF4RU1BVUlIVUh6cFEtaTFYaDZOMzc5VlBGaTJmUVJ6enlRWUFrTk9fRTlPVnpQN0ZSTF9ab1MwenlIRVJLX1BoZkpIMmsxbUljZWJQa2dfdW94SktxZFNfazh2MGRfQXo2TGZSUUlNTXFrSHVxUGFvRWltZ3Z3bWk2MFVEX1U5ZnNsd0Fma0JmY2trbnlIZkNjS3BqcWpfeXdmZzk1Q3EwdXZyaWd3bENvampSbm5sSVF0MmI4Q1hMOGI5YTI0Yy1LQXJQS3FEbTVqbldhd2s?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    }
+  ]
+}

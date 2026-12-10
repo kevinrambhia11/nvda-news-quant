@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-09",
-  "generated_at": "2026-12-09T17:03:59",
+  "entry_day": "2026-12-10",
+  "generated_at": "2026-12-10T17:07:23",
   "articles": [
     {
-      "headline": "the ai boom has a billion dollar backbone taiwan semiconductor",
-      "source": "247wallst.com",
+      "headline": "intel core ultra 9 4950k obtains up to 13 percent lead over 285k 9950x",
+      "source": "wccftech.com",
+      "category": "competitors",
+      "weight": 0.0084,
+      "impact": 0.00259
+    },
+    {
+      "headline": "why a 25 performance jump from a0 to b0 has a chip veteran doubting openais jalapeno spin",
+      "source": "wccftech.com",
       "category": "competitors",
       "weight": 0.0083,
-      "impact": 0.00252
+      "impact": 0.01131
     },
     {
-      "headline": "tecto amplia data centers e qualcomm mira inferencia de ia",
-      "source": "telesintese.com.br",
+      "headline": "south korean trade minister says us chip investment decisions should be left to firms",
+      "source": "thestar.com.my",
       "category": "competitors",
-      "weight": 0.0077,
-      "impact": -0.00256
+      "weight": 0.0072,
+      "impact": -0.00209
     },
     {
-      "headline": "broadcom nasdaq avgo eyes 94 revenue surge as nvidias huang faces congressional scrutiny and a filing deadline",
+      "headline": "live forget beating estimates will broadcoms q4 earnings tonight show it can overcome ais headwinds",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.007,
+      "impact": -0.00213
+    },
+    {
+      "headline": "advanced micro devices amd a data center pivot with weak gaming and client sales 1876032",
+      "source": "insidermonkey.com",
+      "category": "competitors",
+      "weight": 0.0069,
+      "impact": -0.00049
+    },
+    {
+      "headline": "a 25 quarter eps beat streak is on the line when broadcom re avgo earnings calendar 01m9d0jfkhknhjjbeevk5hgd2c",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.00019
+    },
+    {
+      "headline": "broadcom earnings could swing the stock by double digits",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": -0.00868
+    },
+    {
+      "headline": "broadcom q4 2026 earnings avgo 01m9eatbdnfhg3p5wkzy45xhkr",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": -0.00638
+    },
+    {
+      "headline": "broadcom earnings top analysts estimates",
+      "source": "ocbj.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": -0.00713
+    },
+    {
+      "headline": "qualcomms nasdaq qcom 40b non handset revenue target faces test as xpeng builds its own chips",
       "source": "foreignpolicyjournal.com",
       "category": "competitors",
-      "weight": 0.0076,
-      "impact": 0.01052
-    },
-    {
-      "headline": "advanced micro devices vs arm 203702000.html",
-      "source": "aol.com",
-      "category": "competitors",
-      "weight": 0.0074,
-      "impact": 0.00998
-    },
-    {
-      "headline": "amd is under scrutiny over china but analysts say its not another nvidia",
-      "source": "technews.tw",
-      "category": "competitors",
-      "weight": 0.0074,
-      "impact": 0.00446
-    },
-    {
-      "headline": "nvidia ceo noticeably absent at recent tsmc groundbreaking in phoenix",
-      "source": "kjzz.org",
-      "category": "competitors",
-      "weight": 0.0071,
-      "impact": 0.00164
-    },
-    {
-      "headline": "not nvidia not amd artificial 183501000.html",
-      "source": "aol.com",
-      "category": "competitors",
-      "weight": 0.0071,
-      "impact": 0.00463
-    },
-    {
-      "headline": "galaxy s28 ultra il chip snapdragon rischia un passo indietro 2024214",
-      "source": "tecnoandroid.it",
-      "category": "competitors",
-      "weight": 0.0071,
-      "impact": -0.00588
-    },
-    {
-      "headline": "broadcom vs marvell technology stock 194101000.html",
-      "source": "aol.com",
-      "category": "competitors",
-      "weight": 0.007,
-      "impact": 0.00222
-    },
-    {
-      "headline": "howard lutnick nvidia testimony china chip diversion megaspeed 12802519",
-      "source": "newsweek.com",
-      "category": "competitors",
-      "weight": 0.007,
-      "impact": -0.00326
+      "weight": 0.0065,
+      "impact": 0.01035
     }
   ]
 }
