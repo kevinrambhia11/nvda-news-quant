@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-10",
-  "generated_at": "2026-12-10T17:07:23",
+  "entry_day": "2026-12-14",
+  "generated_at": "2026-12-14T17:08:21",
   "articles": [
     {
-      "headline": "intel core ultra 9 4950k obtains up to 13 percent lead over 285k 9950x",
-      "source": "wccftech.com",
-      "category": "competitors",
-      "weight": 0.0084,
-      "impact": 0.00259
-    },
-    {
-      "headline": "why a 25 performance jump from a0 to b0 has a chip veteran doubting openais jalapeno spin",
-      "source": "wccftech.com",
-      "category": "competitors",
-      "weight": 0.0083,
-      "impact": 0.01131
-    },
-    {
-      "headline": "south korean trade minister says us chip investment decisions should be left to firms",
-      "source": "thestar.com.my",
-      "category": "competitors",
-      "weight": 0.0072,
-      "impact": -0.00209
-    },
-    {
-      "headline": "live forget beating estimates will broadcoms q4 earnings tonight show it can overcome ais headwinds",
+      "headline": "amd is down 19 in a month as nvidias turmoil hits ai chip stocks what will it take to get amd stock back to 500",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.007,
-      "impact": -0.00213
+      "weight": 0.0028,
+      "impact": -0.00243
     },
     {
-      "headline": "advanced micro devices amd a data center pivot with weak gaming and client sales 1876032",
+      "headline": "broadcoms move to quietly lock down 460000 pieces of taiwan semiconductors most scarce resource keeps me buying",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0027,
+      "impact": -0.01026
+    },
+    {
+      "headline": "nvidia pays cfo 20 2m for 11 day stint broadcom guides q1 to 38 7b",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0027,
+      "impact": -0.00459
+    },
+    {
+      "headline": "broadcom closed at 350 80 on dec 11 against 481 57 in june amd podcast episode 01m9rptrxdavbah0r4xbnhb6se",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0026,
+      "impact": -0.00695
+    },
+    {
+      "headline": "taiwan semiconductor is set up to double to 700 in 2027 one valuation clue tells why",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0026,
+      "impact": -0.00644
+    },
+    {
+      "headline": "huawei vp china ai scale without nvidia gpus llms 1t to 10t parameters ascend 2027",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": 0.01309
+    },
+    {
+      "headline": "samsung targets 2027 optical engine launch as ai chip connectivity race intensifies",
+      "source": "taiwansun.com",
+      "category": "competitors",
+      "weight": 0.0026,
+      "impact": 0.00449
+    },
+    {
+      "headline": "amazon ships three asus rog nuc 2025 rtx 5070 gaming mini pcs 155 dollars",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0026,
+      "impact": 0.00354
+    },
+    {
+      "headline": "what lies ahead in 2027 for broadcom avgo 1876630",
       "source": "insidermonkey.com",
       "category": "competitors",
-      "weight": 0.0069,
-      "impact": -0.00049
+      "weight": 0.0026,
+      "impact": -0.00106
     },
     {
-      "headline": "a 25 quarter eps beat streak is on the line when broadcom re avgo earnings calendar 01m9d0jfkhknhjjbeevk5hgd2c",
-      "source": "247wallst.com",
+      "headline": "fact check trump us lose ai chip race biden december 11",
+      "source": "wral.com",
       "category": "competitors",
-      "weight": 0.0068,
-      "impact": 0.00019
-    },
-    {
-      "headline": "broadcom earnings could swing the stock by double digits",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0068,
-      "impact": -0.00868
-    },
-    {
-      "headline": "broadcom q4 2026 earnings avgo 01m9eatbdnfhg3p5wkzy45xhkr",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0067,
-      "impact": -0.00638
-    },
-    {
-      "headline": "broadcom earnings top analysts estimates",
-      "source": "ocbj.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": -0.00713
-    },
-    {
-      "headline": "qualcomms nasdaq qcom 40b non handset revenue target faces test as xpeng builds its own chips",
-      "source": "foreignpolicyjournal.com",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": 0.01035
+      "weight": 0.0026,
+      "impact": 0.00768
     }
   ]
 }
