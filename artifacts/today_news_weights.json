@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-14",
-  "generated_at": "2026-12-14T17:08:21",
+  "entry_day": "2026-12-15",
+  "generated_at": "2026-12-15T17:03:40",
   "articles": [
     {
-      "headline": "amd is down 19 in a month as nvidias turmoil hits ai chip stocks what will it take to get amd stock back to 500",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0028,
-      "impact": -0.00243
+      "headline": "retail investors stock market trading trends nvidia chips dip buying outlook 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.0072,
+      "impact": -0.02069
     },
     {
-      "headline": "broadcoms move to quietly lock down 460000 pieces of taiwan semiconductors most scarce resource keeps me buying",
+      "headline": "tsmc and samsung top this emerging markets etf it also adds 6000 of treasury exposure to every 10000 invested",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0027,
-      "impact": -0.01026
+      "weight": 0.0071,
+      "impact": -0.00916
     },
     {
-      "headline": "nvidia pays cfo 20 2m for 11 day stint broadcom guides q1 to 38 7b",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0027,
-      "impact": -0.00459
-    },
-    {
-      "headline": "broadcom closed at 350 80 on dec 11 against 481 57 in june amd podcast episode 01m9rptrxdavbah0r4xbnhb6se",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0026,
-      "impact": -0.00695
-    },
-    {
-      "headline": "taiwan semiconductor is set up to double to 700 in 2027 one valuation clue tells why",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0026,
-      "impact": -0.00644
-    },
-    {
-      "headline": "huawei vp china ai scale without nvidia gpus llms 1t to 10t parameters ascend 2027",
+      "headline": "gigabyte gaming a16 laptop with rtx 5070 and 165 hz display drops to just 1199 at best buy",
       "source": "wccftech.com",
       "category": "nvda",
-      "weight": 0.0026,
-      "impact": 0.01309
+      "weight": 0.0071,
+      "impact": 7e-05
     },
     {
-      "headline": "samsung targets 2027 optical engine launch as ai chip connectivity race intensifies",
-      "source": "taiwansun.com",
-      "category": "competitors",
-      "weight": 0.0026,
-      "impact": 0.00449
-    },
-    {
-      "headline": "amazon ships three asus rog nuc 2025 rtx 5070 gaming mini pcs 155 dollars",
+      "headline": "gpu curve lab vs msi afterburner undervolt testing",
       "source": "wccftech.com",
       "category": "nvda",
-      "weight": 0.0026,
-      "impact": 0.00354
+      "weight": 0.007,
+      "impact": 0.01394
     },
     {
-      "headline": "what lies ahead in 2027 for broadcom avgo 1876630",
+      "headline": "weekly news roundup nvidia samsung tsmc competition.html",
+      "source": "digitimes.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.00182
+    },
+    {
+      "headline": "cerence ai advances production grade generative ai at the edge with qualcomm",
+      "source": "ai-online.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.00668
+    },
+    {
+      "headline": "a 115200 up front gap separates two chip dividend plays qualcomm nasdaq qcom vs microchip technology nasdaq mchp",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": 0.00811
+    },
+    {
+      "headline": "gsa semiconductor aifactoriesdatacenters",
+      "source": "siliconangle.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": -0.00672
+    },
+    {
+      "headline": "investors are gobbling up broadcom avgo shares ahead of these shareholder initiatives 1877607",
       "source": "insidermonkey.com",
       "category": "competitors",
-      "weight": 0.0026,
-      "impact": -0.00106
+      "weight": 0.0065,
+      "impact": -0.00609
     },
     {
-      "headline": "fact check trump us lose ai chip race biden december 11",
-      "source": "wral.com",
+      "headline": "qualcomm aktie teurere chips schwaechere nachfrage 971814",
+      "source": "boerse-express.com",
       "category": "competitors",
-      "weight": 0.0026,
-      "impact": 0.00768
+      "weight": 0.0065,
+      "impact": 0.00967
     }
   ]
 }

@@ -9,19 +9,19 @@
       "fails_since_ok": 0
     },
     "news-topup": {
-      "last_run": "2026-12-14T17:07:27",
+      "last_run": "2026-12-15T17:03:11",
       "ok": true,
       "note": null,
-      "secs": 435.6,
-      "last_ok": "2026-12-14T17:07:27",
+      "secs": 186.7,
+      "last_ok": "2026-12-15T17:03:11",
       "fails_since_ok": 0
     },
     "log-headlines": {
-      "last_run": "2026-12-14T17:30:28",
+      "last_run": "2026-12-15T16:30:45",
       "ok": true,
       "note": null,
-      "secs": 22.9,
-      "last_ok": "2026-12-14T17:30:28",
+      "secs": 31.8,
+      "last_ok": "2026-12-15T16:30:45",
       "fails_since_ok": 0
     },
     "industry-backfill": {
@@ -41,11 +41,11 @@
       "fails_since_ok": 0
     },
     "fetch": {
-      "last_run": "2026-12-14T13:06:57",
+      "last_run": "2026-12-15T12:36:39",
       "ok": true,
       "note": null,
-      "secs": 55.0,
-      "last_ok": "2026-12-14T13:06:57",
+      "secs": 45.0,
+      "last_ok": "2026-12-15T12:36:39",
       "fails_since_ok": 0
     },
     "news2": {
@@ -113,19 +113,19 @@
       "fails_since_ok": 0
     },
     "learn": {
-      "last_run": "2026-12-14T17:08:22",
+      "last_run": "2026-12-15T17:03:40",
       "ok": true,
       "note": null,
-      "secs": 49.8,
-      "last_ok": "2026-12-14T17:08:22",
+      "secs": 24.7,
+      "last_ok": "2026-12-15T17:03:40",
       "fails_since_ok": 0
     },
     "signal": {
-      "last_run": "2026-12-10T18:34:28",
+      "last_run": "2026-12-15T17:07:13",
       "ok": true,
       "note": null,
-      "secs": 5218.7,
-      "last_ok": "2026-12-10T18:34:28",
+      "secs": 209.5,
+      "last_ok": "2026-12-15T17:07:13",
       "fails_since_ok": 0
     },
     "grade": {
@@ -137,7 +137,7 @@
       "fails_since_ok": 0
     }
   },
-  "updated": "2026-12-15T00:53:56",
+  "updated": "2026-12-15T17:07:13",
   "data_warnings": [],
-  "data_checked": "2026-12-14T17:08:22"
+  "data_checked": "2026-12-15T17:07:13"
 }
