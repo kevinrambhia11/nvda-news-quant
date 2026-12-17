@@ -1,0 +1,139 @@
+{
+  "generated_at": "2026-12-17T17:08:49",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-17",
+  "last_close": 123.28,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 123.28,
+    "latest": 129.48,
+    "gap_pct": 0.0503,
+    "session": "pre-market",
+    "as_of_et": "06:38 ET"
+  },
+  "model_prob_up": 0.5428,
+  "prob_big_move": 0.5259,
+  "big_move_threshold": 0.021,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.1222,
+  "headline_count": 142,
+  "article_count": 190,
+  "fulltext": {
+    "stories": 142,
+    "read_full": 95,
+    "read_partial": 6,
+    "headline_only": 41,
+    "alt_searches": 12,
+    "elapsed_s": 143.8
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 0,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5116,
+  "brain_top_news": [
+    {
+      "headline": "top chip stock picks to buy marvl snps mu avgo 2026 12",
+      "source": "businessinsider.com",
+      "category": "competitors",
+      "weight": 0.0089,
+      "impact": -0.01234
+    },
+    {
+      "headline": "ai chip stocks lead markets to best day in weeks.html",
+      "source": "newser.com",
+      "category": "competitors",
+      "weight": 0.0071,
+      "impact": -0.00088
+    },
+    {
+      "headline": "qualcomm could be the sleeper ai winner nobody saw coming",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.007,
+      "impact": 0.00121
+    },
+    {
+      "headline": "snapdragon 8 elite gen 6 chips may cost phone makers up to 350 each hinting at pricier flagships in 2027 article 1410527",
+      "source": "moneycontrol.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": 0.00201
+    },
+    {
+      "headline": "ast glass substrate broadcom toppan joint venture.html",
+      "source": "digitimes.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": -0.00351
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia\u2019s stock has officially shed 50% in less than 50 trading days: \u2018We think it will be hard for a while\u2019 - MarketWatch",
+      "source": "MarketWatch",
+      "score": -0.971,
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNaUxSRTU3TFd0SDZ3TWs0SG1JT3paUmJJc1lVU3RuRlNzcUNrLW9XR3k4ZHo2RUltRGpnVmxTNEtUdVZTXzlHUE5Sa285WTdtdlV3OU1GTlpVRk1IMkpQSUMwemdmLVdZNVl6UkVicHpaZEhNdkFFR3h0RmlpakpxVU5aVDhpckpIa2hTZUxaTmRvOUZNdHU3SGVYdnctYVc2MG10N2tXTURTaWhIajJMOXdLNUt0eEJXdHNIbE9Ed0ZULTRub2hXdHY5VVBsYUZ0R1ltN3AzWGlocExDaHc?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nvidia stock sinks further, erases 50% of its market cap value since October peak - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.968,
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQRVBVZTA4d0FMZFE2TFh1dGFXa01VdTJFdVpBbExjUWdVSWNuRlRsS2Q3VEFaSlZZcVdTTE9nM2plZktIQkVIcksxekZMWFhxczVKOWw1R0IzX3dGQ3NKLVd5N3RodlBYcGd3aVdNZUVCN0Q2aC1QSnVJNlBudUdDZ3hRUmpXNGR1MEhiSDF0OU1SdExoUUdrZTF4SzNSZHliWTRLdF9BNEJoeE85Rm04cEphVnIwNTVySHh1SQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+      "source": "finviz",
+      "score": -0.96,
+      "url": "https://finance.yahoo.com/technology/ai/articles/amzn-googl-nvda-mu-focus-085729992.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Nvidia\u2019s stock edges higher, but the company\u2019s challenges are mounting - MarketWatch",
+      "source": "MarketWatch",
+      "score": 0.837,
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQb3NiMzdleV9vSEYzWjBOd19RNkxzZy1NQ0ViMEFNaGZXMnJaUDlEc0hxVk11Yk1veVRySTFCMU9mRk1QdXBOSUFMTnROQkxMczE2eFZWcHZ0dlZSa1hiOWlCdENCdFNmVXVONlEyeUFwWGVTZ2o4STdFWGdvUGkyYVRxY1NSWFB2WHY5djFrLWZTSVNUT2xPSTU5QU5SN1drQXdsRTFnSEg?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "S&P 500, Nasdaq Futures Gain Amid Uptick In Chipmaker Stocks  META, ANT, NVDA, AVGO In Focus",
+      "source": "finviz",
+      "score": 0.775,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-gain-003419663.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Bessent: U.S. won\u2019t sell China AI chips more advanced than Nvidia\u2019s H200",
+      "source": "yahoo_rss",
+      "score": 0.686,
+      "url": "https://finance.yahoo.com/technology/ai/articles/bessent-u-won-t-sell-105754002.html?.tsrc=rss",
+      "n_sources": 3,
+      "also_from": [
+        "finviz",
+        "finviz"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}
