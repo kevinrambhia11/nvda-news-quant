@@ -1,0 +1,100 @@
+{
+  "generated_at": "2026-12-21T17:05:30",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-21",
+  "last_close": 141.22,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 141.22,
+    "latest": 144.85,
+    "gap_pct": 0.0257,
+    "session": "pre-market",
+    "as_of_et": "06:35 ET"
+  },
+  "model_prob_up": 0.5257,
+  "prob_big_move": 0.5259,
+  "big_move_threshold": 0.0225,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.0679,
+  "headline_count": 140,
+  "article_count": 182,
+  "fulltext": {
+    "stories": 140,
+    "read_full": 80,
+    "read_partial": 5,
+    "headline_only": 55,
+    "alt_searches": 12,
+    "elapsed_s": 138.3
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 6,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5078,
+  "brain_top_news": [],
+  "most_negative": [
+    {
+      "title": "Nvidia Stock Is Down 49% From Its High. History Suggests a $5,000 Investment Made Now Could Be Worth This Much by the End of 2027. - Nasdaq",
+      "source": "google_news",
+      "score": -0.958,
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNGdTZWFaWE8wWEY3SGRaZ21qbk9HRWc2bGFSbWZka2dxNlRZMm1tLUh6M0o2akxUajNWUXF1MTN0MW5pbzItcVZvSUd2MWdoR0RKbVVTVkptUGRubHpwQXpsQTltRkJSdmNtdTJWRjF2U2otVDAzTl83ZDRLYUFLbmhCQWlSMW9EZlBWWjFnY2sxODcwSVpjYTlzVU1XT1VkYXlGblVJa1RtSWxuSkt2ZlBoNkp5ZnF4bHc?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    },
+    {
+      "title": "Nvidia Stock Is Down 48%. Is It a No-Brainer Buy at $125 or a Value Trap? - Nasdaq",
+      "source": "google_news",
+      "score": -0.947,
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNaFRhNEQtd2NZU3RmcVJzU1BHQXBTeHp3cHBfUDR1MHctMVVBcW1reVczRnJtb2VEX2lURkxZWElNXzlJUWo0TGlwdTB6VGE1SlQ1R1hHdWZwLUNGQUgwQ3pwZ1B0X1UxTE9xcEE2Sm9lcXkxVXJQbk9YNERYVXJaVW1adzZsSUxvZVFfeno1Q3dUUQ?oc=5",
+      "n_sources": 2,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.theglobeandmail.com"
+    },
+    {
+      "title": "Watch Nvidia Chip Scandal Reveals Deepening Rifts in Trump\u2019s Cabinet - Bloomberg",
+      "source": "Bloomberg",
+      "score": -0.932,
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOX2pwLWpjMl9hVm85R3hoQldQM19kWDhqLTA5b1h2UzM2SGVrUFJmOV9MMHpnNzMzSEREajdVd0dYZ1diQUJuRzFYV3lQcmt5d2pxb245dHRYUHhuZ3ZDbVBlZXM5VXdsdjJGNVVzbGpIb2ZtWUoxUGRQaWlfcHVZQQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.businesstimes.com.sg"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Nvidia\u2019s Reported AI Chip Rental Proposal Could Capture Major GPU-Rental Revenue - TipRanks",
+      "source": "TipRanks",
+      "score": 0.923,
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtvZkZsTWdUSl9CRnFrMU5HZEZKaXR3VUs1ZE9peUtpdmRUcVdCTmw1TWgwcFNCWUlQZXpVUVl1SEZlNGhDZUxaSHNkTTMxQnBIRldLLWswdE9pWnNJRHhYbWxyVEt1STU0Q1BxYTc4d2owMVR0Q3QwamsyRjhfdDRpMmNzcWYxTVdCb1FOTGdNdUVPZ1VQTzZzMkRybXhHWHlRZDBRRnJkSWM?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Oracle Has Just Delivered Incredible News for Nvidia Investors, Making the AI Stock a No-Brainer Buy - Nasdaq",
+      "source": "google_news",
+      "score": 0.905,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOXBkZ3I0SFVvOEU3TEZvZEVyTktXalJSaGo2WkNNbWI1Q2psYi1KZE9UcXU5LXBBbjBFSmg4Y0tLaHpPY29HcHlxTm9XRjB3bDJLNTV3d2d1dlRQMWZYU20wd3JQRkdHajFGbTNobkN6RVpvaktveTdwbDNEQVp3RXYySF9FQWpSVS1DTlpUYzhZc3duakEzUTFDbHUxRkdWb1J0Y25qeDZaTUxlU0JnWWNVQnJtenBqT2l5YUxR?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    },
+    {
+      "title": "Nvidia Stock Faces New Risks as Amazon Secures Longer Payment Terms - Forbes",
+      "source": "google_news",
+      "score": 0.655,
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTm9FSk9SbGIyQXZOLUU2ZVVkMzhHbW9IVzJhQjNwQWM0UEdMdzl1OFZRMjFVMlgwbEE0ZllwZ3BpakxNOEpaYkFNd2h0a0o4VHJYTVRYSXFCcTIyTTRuQkNXaHBqa2Y0dExBWGZjWEFNd2hnWHJqdV9WU2FuSTRHRlN3c0VIS1ZtdlNQNFRwNTBPc2U3VEgwd3hXZVczdlZMaGRJVmdPbUhleVhCLVYxbg?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ]
+}
