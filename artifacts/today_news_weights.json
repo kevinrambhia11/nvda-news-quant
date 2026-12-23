@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-17",
-  "generated_at": "2026-12-21T17:01:08",
+  "entry_day": "2026-12-22",
+  "generated_at": "2026-12-23T17:06:25",
   "articles": [
     {
-      "headline": "top chip stock picks to buy marvl snps mu avgo 2026 12",
-      "source": "businessinsider.com",
+      "headline": "wall street stocks megacaps ai chip nvidia huang 6730376",
+      "source": "channelnewsasia.com",
       "category": "competitors",
-      "weight": 0.0089,
-      "impact": -0.01234
+      "weight": 0.0078,
+      "impact": 0.00753
     },
     {
-      "headline": "ai chip stocks lead markets to best day in weeks.html",
-      "source": "newser.com",
+      "headline": "apple reworked its chip design for faster memory qualcomm reportedly wont follow suit for 2027 phones",
+      "source": "digitaltrends.com",
       "category": "competitors",
-      "weight": 0.0071,
-      "impact": -0.00088
+      "weight": 0.0069,
+      "impact": 0.00063
     },
     {
-      "headline": "qualcomm could be the sleeper ai winner nobody saw coming",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.007,
-      "impact": 0.00121
-    },
-    {
-      "headline": "snapdragon 8 elite gen 6 chips may cost phone makers up to 350 each hinting at pricier flagships in 2027 article 1410527",
-      "source": "moneycontrol.com",
+      "headline": "house passes bill to tighten export controls on ai chip sales to china 6139495",
+      "source": "theepochtimes.com",
       "category": "competitors",
       "weight": 0.0067,
-      "impact": 0.00201
+      "impact": -8e-05
     },
     {
-      "headline": "ast glass substrate broadcom toppan joint venture.html",
+      "headline": "community colleges semiconductor training chips",
+      "source": "record-bee.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": 0.00549
+    },
+    {
+      "headline": "wall street rises for 4th day offsetting chip weakness",
+      "source": "staradvertiser.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": 0.00014
+    },
+    {
+      "headline": "nvidia shares us china ai chip export controls 1881381",
+      "source": "ibtimes.com.au",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": -0.00042
+    },
+    {
+      "headline": "135599 qualcomm china reportedly planning 7 workforce reduction through early 2027",
+      "source": "chinatechnews.com",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": 0.00096
+    },
+    {
+      "headline": "nvidia vs broadcom better ai 181259000.html",
+      "source": "aol.com",
+      "category": "competitors",
+      "weight": 0.0064,
+      "impact": 0.00548
+    },
+    {
+      "headline": "qualcomm data center business staff acquisition.html",
       "source": "digitimes.com",
       "category": "competitors",
-      "weight": 0.0067,
-      "impact": -0.00351
+      "weight": 0.0064,
+      "impact": -0.0033
     },
     {
-      "headline": "the safe vym dividend fund retirees love has 6 of its money in one chip stock thats already fallen 27",
-      "source": "247wallst.com",
+      "headline": "prezzi chip rincari 2027 smartphone 1189446",
+      "source": "tuttoandroid.net",
       "category": "competitors",
-      "weight": 0.0067,
-      "impact": -0.00483
-    },
-    {
-      "headline": "the robust growth continues in q1 2027 says broadcom ceo hock tan the stock just rose 4 extending a 17 one week rally",
-      "source": "247wallst.com",
-      "category": "competitors",
-      "weight": 0.0067,
-      "impact": -0.00436
-    },
-    {
-      "headline": "samsung could be ready to copy apples playbook and ditch qualcomm forever galaxy s28 tipped for own brand chips",
-      "source": "t3.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.00553
-    },
-    {
-      "headline": "tsmc picks texas for new 22.6bn chip campus governor says",
-      "source": "nikkei.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": -0.00082
-    },
-    {
-      "headline": "trump jensen huang right work for china treated badly g20 2026 12",
-      "source": "businessinsider.com",
-      "category": "nvda",
-      "weight": 0.0066,
-      "impact": -0.01132
+      "weight": 0.0064,
+      "impact": 0.00981
     }
   ]
 }
