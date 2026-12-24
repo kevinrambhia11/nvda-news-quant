@@ -1,0 +1,141 @@
+{
+  "generated_at": "2026-12-24T17:09:12",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-24",
+  "last_close": 140.81,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 140.81,
+    "latest": 139.54,
+    "gap_pct": -0.009,
+    "session": "after-hours",
+    "as_of_et": "19:55 ET"
+  },
+  "model_prob_up": 0.5114,
+  "prob_big_move": 0.5259,
+  "big_move_threshold": 0.0233,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.0535,
+  "headline_count": 172,
+  "article_count": 218,
+  "fulltext": {
+    "stories": 172,
+    "read_full": 107,
+    "read_partial": 4,
+    "headline_only": 61,
+    "alt_searches": 12,
+    "elapsed_s": 151.0
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 11,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5,
+  "brain_top_news": [
+    {
+      "headline": "drops for nvidia other chip stocks threaten wall streets 4 day winning streak",
+      "source": "koreatimes.co.kr",
+      "category": "competitors",
+      "weight": 0.0076,
+      "impact": -0.00995
+    },
+    {
+      "headline": "custom ai chips projected to outsell gpus in 2027 how ai agents threaten nvidias cuda moat why hyperscalers are building",
+      "source": "tomshardware.com",
+      "category": "competitors",
+      "weight": 0.0071,
+      "impact": 0.0116
+    },
+    {
+      "headline": "beating cuda with ordinary rust",
+      "source": "vectorware.com",
+      "category": "nvda",
+      "weight": 0.0071,
+      "impact": -0.01064
+    },
+    {
+      "headline": "nvidia salaries reveal how much engineers researchers get paid 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.007,
+      "impact": -0.01525
+    },
+    {
+      "headline": "asian stocks close mixed after chip stocks sink",
+      "source": "dailyadvertiser.com.au",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": -0.00743
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Taiwans Worst December in 26 Years Could Signal Trouble for Nvidia",
+      "source": "finviz",
+      "score": -0.971,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/taiwan-worst-december-26-years-003133516.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia stock extends losses as S&P cuts chip giant's credit rating - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.97,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOTgtWWhBWnRXRFJscFJpTUFfNzF6NW5NcGppaUt6LWxPaEVBcS1ZWUFjUlNvczE1Sm5VZFhSblcxWmNTd3kwTU5mUWhsLWxMMG1OVFE1ejdFcnpNMHZpVHNXV3E2ZjRjZzk5N3hDNVpWMmZzUFJOSVVORGZkaVZqdEpXcjlFc0xianFuY2sxMEtmcWxaWU80SE9MSzNBYWl6b05HSlpFSUI2YXVsRVZEMGJGaU5RWk8xaFJRWmpB?oc=5",
+      "n_sources": 2,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "S&P 500, Nasdaq end lower on chip-export curbs, Nvidia downgrade - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "score": -0.963,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ2hRWG1FWndSeHA1R0RFUVVOeTRmMF96YXgzSnFSZWJNTEt2ZE9KcGFsYjltcGRnSWhieXd1ajlib09xU1NhZGo4c1NBcFNSMnJ1ZXdOeWVUVFZxQWJuZEM5dFFGNXVHdEU2UWpqc1lZdmtsQ1Z1NktFY1RpVjRFT3NFNkVRMlJjeG1ibXhVTE81eFk?oc=5",
+      "n_sources": 3,
+      "also_from": [
+        "Reuters",
+        "google_news"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Nvidia Could Be The Mag 9's Best-Performing Stock In H1 2027 \u2014 Gene Munster Sees Revenue Growth Beating 75% - Yahoo Finance",
+      "source": "google_news",
+      "score": 0.949,
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYURNSmdBT2NJU2UzUW9pdEFfc2tTWkpLanJYQlZ1WTdmdXNNejJfc1RjRWRjX0ktOFpiUjYxODdHbWg1S18ydmg4c0w0cFlRenlOQnZPbG9YeG56c0JlRldieWk0WVRZRGZCZURaVTRjdUVTczB0Y0sxbnE4cDNubkRoVEtzNk1tVEFuOWpGYVJjMDA?oc=5",
+      "n_sources": 2,
+      "also_from": [
+        "finviz"
+      ],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Stock Market Today, Dec. 23: Nvidia Rises on Reports of $250 Billion SpaceX Chip Order - The Motley Fool",
+      "source": "google_news",
+      "score": 0.928,
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWXlDRVIwY2I2WmxZdThYaVc2LVJZemV6djJTTUY4cm91Y3JyRFQySEhZaFlQc21NbklScGZpV01xVldEUE9WSDZCMzhELTVMbnJwMGNFczhSOUJnMTZKZkpJdmZJU3ZMeUtnSkRfNm91Yjg5WmdGVGVRcWh1aF9MXzYtWHI4eHF0TFFmd1lFWmZZamJfWmlva0xNX2xtOGJ4Qm1SdjAwVjNMTnB1cnFtLUZfeTYzdXhtaEJNRXdJRWhMdVhlTEpzbE5yOE05TEszekJBN0NvWjJYVDdERUZj?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    },
+    {
+      "title": "Prediction: Nvidia Stock Will Skyrocket in 2027 Thanks to This Incredible News From Micron CEO Sanjay Mehrotra - The Motley Fool",
+      "source": "google_news",
+      "score": 0.927,
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYVgzMnZYdTBJdzBGSHhVR1Z6dXVVckZMLUtYYmNtU2puZXpydG1pbUFxV0ZORkVDSjdDQWRwZXRlNndHUU85WlZyR3Ntd0E4V3ZnUHkzUXpjNVg5dkJ4N0lxN1B3TGRNQlkxTWFnbkQxNDRISXVUbjBZM05zM3V6bHQyM3RuYkhEM2otWmRVYkdTb3ltZ0RqMl90VGt1U1I3Uk1VMTFvOGtwdkpfYkVyeVFsZndUMEVSUWdKdGt3eHJXc3VlTHlrMTlfYXNQa0hpLVBFNmRCakplMHpkdFpaN2JLYUllRk0?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    }
+  ]
+}

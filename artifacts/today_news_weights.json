@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-22",
-  "generated_at": "2026-12-23T17:06:25",
+  "entry_day": "2026-12-24",
+  "generated_at": "2026-12-24T17:04:16",
   "articles": [
     {
-      "headline": "wall street stocks megacaps ai chip nvidia huang 6730376",
-      "source": "channelnewsasia.com",
+      "headline": "drops for nvidia other chip stocks threaten wall streets 4 day winning streak",
+      "source": "koreatimes.co.kr",
       "category": "competitors",
-      "weight": 0.0078,
-      "impact": 0.00753
+      "weight": 0.0076,
+      "impact": -0.00995
     },
     {
-      "headline": "apple reworked its chip design for faster memory qualcomm reportedly wont follow suit for 2027 phones",
-      "source": "digitaltrends.com",
+      "headline": "custom ai chips projected to outsell gpus in 2027 how ai agents threaten nvidias cuda moat why hyperscalers are building",
+      "source": "tomshardware.com",
       "category": "competitors",
-      "weight": 0.0069,
-      "impact": 0.00063
+      "weight": 0.0071,
+      "impact": 0.0116
     },
     {
-      "headline": "house passes bill to tighten export controls on ai chip sales to china 6139495",
-      "source": "theepochtimes.com",
-      "category": "competitors",
-      "weight": 0.0067,
-      "impact": -8e-05
+      "headline": "beating cuda with ordinary rust",
+      "source": "vectorware.com",
+      "category": "nvda",
+      "weight": 0.0071,
+      "impact": -0.01064
     },
     {
-      "headline": "community colleges semiconductor training chips",
-      "source": "record-bee.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.00549
+      "headline": "nvidia salaries reveal how much engineers researchers get paid 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.007,
+      "impact": -0.01525
     },
     {
-      "headline": "wall street rises for 4th day offsetting chip weakness",
+      "headline": "asian stocks close mixed after chip stocks sink",
+      "source": "dailyadvertiser.com.au",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": -0.00743
+    },
+    {
+      "headline": "asian shares are mixed after chip stocks sank on wall street",
+      "source": "kob.com",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": -0.00782
+    },
+    {
+      "headline": "world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
+      "source": "kob.com",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": -0.00613
+    },
+    {
+      "headline": "trump diz que analisa se vai sancionar controles a exportacao de chips aprovados pelo congresso",
+      "source": "gazetadopovo.com.br",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": 0.00456
+    },
+    {
+      "headline": "trump says well see on ai chip export control bill",
       "source": "staradvertiser.com",
       "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.00014
-    },
-    {
-      "headline": "nvidia shares us china ai chip export controls 1881381",
-      "source": "ibtimes.com.au",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": -0.00042
-    },
-    {
-      "headline": "135599 qualcomm china reportedly planning 7 workforce reduction through early 2027",
-      "source": "chinatechnews.com",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": 0.00096
-    },
-    {
-      "headline": "nvidia vs broadcom better ai 181259000.html",
-      "source": "aol.com",
-      "category": "competitors",
       "weight": 0.0064,
-      "impact": 0.00548
+      "impact": 0.00517
     },
     {
-      "headline": "qualcomm data center business staff acquisition.html",
+      "headline": "samsung broadcom packaging tsmc production.html",
       "source": "digitimes.com",
       "category": "competitors",
       "weight": 0.0064,
-      "impact": -0.0033
-    },
-    {
-      "headline": "prezzi chip rincari 2027 smartphone 1189446",
-      "source": "tuttoandroid.net",
-      "category": "competitors",
-      "weight": 0.0064,
-      "impact": 0.00981
+      "impact": -0.00408
     }
   ]
 }
