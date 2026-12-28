@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-24",
-  "generated_at": "2026-12-25T17:06:18",
+  "entry_day": "2026-12-28",
+  "generated_at": "2026-12-28T17:06:10",
   "articles": [
     {
-      "headline": "drops for nvidia other chip stocks threaten wall streets 4 day winning streak",
-      "source": "koreatimes.co.kr",
+      "headline": "michael burry chip stocks broadcom nvidia ai avgo 2026 12",
+      "source": "businessinsider.com",
       "category": "competitors",
-      "weight": 0.0076,
-      "impact": -0.00995
+      "weight": 0.0027,
+      "impact": -0.01283
     },
     {
-      "headline": "custom ai chips projected to outsell gpus in 2027 how ai agents threaten nvidias cuda moat why hyperscalers are building",
-      "source": "tomshardware.com",
+      "headline": "trump sign bill restricting chinas access ai chips beijing warns countermeasures 6736406",
+      "source": "channelnewsasia.com",
       "category": "competitors",
-      "weight": 0.0071,
-      "impact": 0.0116
+      "weight": 0.0023,
+      "impact": 0.009
     },
     {
-      "headline": "beating cuda with ordinary rust",
-      "source": "vectorware.com",
-      "category": "nvda",
-      "weight": 0.0071,
-      "impact": -0.01064
+      "headline": "trump sign bill restricting chinas access ai chips beijing threatens retaliation 6736406",
+      "source": "channelnewsasia.com",
+      "category": "competitors",
+      "weight": 0.0022,
+      "impact": 0.01062
     },
     {
-      "headline": "nvidia salaries reveal how much engineers researchers get paid 2026 12",
+      "headline": "nvidia in 2026 ai chip breakthroughs growing competition and what lies ahead in 2027",
+      "source": "euronews.com",
+      "category": "competitors",
+      "weight": 0.0021,
+      "impact": 0.00231
+    },
+    {
+      "headline": "buy broadcom at 398 why michael burrys value math matters more than todays multiple",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0021,
+      "impact": -0.00648
+    },
+    {
+      "headline": "retroid pocket flip 3 display chip",
+      "source": "blogspan.net",
+      "category": "competitors",
+      "weight": 0.002,
+      "impact": 0.00356
+    },
+    {
+      "headline": "michael burry chip stocks broadcom nvidia ai avgo 2026 12",
       "source": "businessinsider.com",
       "category": "nvda",
-      "weight": 0.007,
-      "impact": -0.01525
+      "weight": 0.002,
+      "impact": -0.01624
     },
     {
-      "headline": "asian stocks close mixed after chip stocks sink",
-      "source": "dailyadvertiser.com.au",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": -0.00743
+      "headline": "grand theft auto vi unofficial pc port tequila ray tracing nvidia rtx",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.002,
+      "impact": 0.00674
     },
     {
-      "headline": "asian shares are mixed after chip stocks sank on wall street",
-      "source": "kob.com",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": -0.00782
+      "headline": "nvidias gtx 1080 ti refuses to die ai assisted doom the dark ages mod bypasses mandatory ray tracing achieves 64 fps at ",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.002,
+      "impact": 0.01389
     },
     {
-      "headline": "world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
-      "source": "kob.com",
+      "headline": "global semiconductor boom ai demand drives market beyond 18 trillion",
+      "source": "britainnews.net",
       "category": "competitors",
-      "weight": 0.0065,
-      "impact": -0.00613
-    },
-    {
-      "headline": "trump diz que analisa se vai sancionar controles a exportacao de chips aprovados pelo congresso",
-      "source": "gazetadopovo.com.br",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": 0.00456
-    },
-    {
-      "headline": "trump says well see on ai chip export control bill",
-      "source": "staradvertiser.com",
-      "category": "competitors",
-      "weight": 0.0064,
-      "impact": 0.00517
-    },
-    {
-      "headline": "samsung broadcom packaging tsmc production.html",
-      "source": "digitimes.com",
-      "category": "competitors",
-      "weight": 0.0064,
-      "impact": -0.00408
+      "weight": 0.002,
+      "impact": 0.00114
     }
   ]
 }

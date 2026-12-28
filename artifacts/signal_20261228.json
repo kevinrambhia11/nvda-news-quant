@@ -1,38 +1,134 @@
 {
-  "generated_at": "2026-12-25T17:08:18",
+  "generated_at": "2026-12-28T17:08:06",
   "ticker": "NVDA",
   "entry_day": "2026-12-28",
   "last_close": 141.83,
   "model_trained_through": "2026-12-02",
-  "gap_context": {
-    "prev_close": 141.83,
-    "latest": 140.86,
-    "gap_pct": -0.0068,
-    "session": "after-hours",
-    "as_of_et": "16:59 ET"
-  },
+  "gap_context": null,
   "model_prob_up": 0.5428,
-  "prob_big_move": 0.5259,
+  "prob_big_move": 0.5065,
   "big_move_threshold": 0.024,
   "action": "HOLD (keep current position)",
-  "headline_sentiment": 0.0,
-  "headline_count": 0,
-  "article_count": 0,
+  "headline_sentiment": -0.1399,
+  "headline_count": 146,
+  "article_count": 180,
   "fulltext": {
-    "stories": 0,
+    "stories": 146,
     "read_full": 0,
     "read_partial": 0,
-    "headline_only": 0,
-    "alt_searches": 0,
-    "elapsed_s": 0.3
+    "headline_only": 146,
+    "alt_searches": 12,
+    "elapsed_s": 48.0
   },
   "data_warnings": [],
-  "headlines_degraded": true,
+  "headlines_degraded": false,
   "sentiment_backend": "finbert",
   "stocktwits_bulls": 0,
   "stocktwits_bears": 0,
-  "advisory_composite": 0.5428,
-  "brain_top_news": [],
-  "most_negative": [],
-  "most_positive": []
+  "advisory_composite": 0.509,
+  "brain_top_news": [
+    {
+      "headline": "michael burry chip stocks broadcom nvidia ai avgo 2026 12",
+      "source": "businessinsider.com",
+      "category": "competitors",
+      "weight": 0.0027,
+      "impact": -0.01283
+    },
+    {
+      "headline": "trump sign bill restricting chinas access ai chips beijing warns countermeasures 6736406",
+      "source": "channelnewsasia.com",
+      "category": "competitors",
+      "weight": 0.0023,
+      "impact": 0.009
+    },
+    {
+      "headline": "trump sign bill restricting chinas access ai chips beijing threatens retaliation 6736406",
+      "source": "channelnewsasia.com",
+      "category": "competitors",
+      "weight": 0.0022,
+      "impact": 0.01062
+    },
+    {
+      "headline": "nvidia in 2026 ai chip breakthroughs growing competition and what lies ahead in 2027",
+      "source": "euronews.com",
+      "category": "competitors",
+      "weight": 0.0021,
+      "impact": 0.00231
+    },
+    {
+      "headline": "buy broadcom at 398 why michael burrys value math matters more than todays multiple",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0021,
+      "impact": -0.00648
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia Takes On Its Own Customers as Stock Plunges 41% From Peak - BeInCrypto",
+      "source": "google_news",
+      "score": -0.968,
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9Jd2xuYUVUXzRIdmRaZkZuSzNCMXBGaWxlN0FiSTIyVmxiZ25BaXZFYWoxN1h3U01uaFNiSmh1d0d5MHJaTWd3SmJoaG5TNFdYLVl6LU5OVWJqUG94allucTdiRnVWQWlFRVllTzRacw?oc=5",
+      "n_sources": 2,
+      "also_from": [
+        "finviz"
+      ],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nvidia stock sinks 4% as S&P cuts chip giant's credit rating - Yahoo Finance",
+      "source": "google_news",
+      "score": -0.965,
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTXVidVdkY1ZVVE9GWFhOVjRJSEhuSVg5WkdNTG80bnZlX2k5ekdNWmpOanhOQUh0WXo5dFdvcUg0SEt0UzNUMzM3ZHJmR3RDdXNqcTdEeWtZczRxQ3hQNjZPR0drTWxMbXlfcUtibWF6MHh1V2c5WXhTT1Q3RzgwN2t1c3Jla2syRkREdlh5WEpTUTE0NnRyLVp6WkJNdkw5a00zUGZNZUV3TUZJNXJmRm9GT2NRQzhLRzl0X1Nn?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Trump Says China Chip Bill Is Bad And Dangerous But Will Let It Pass  NVDA, AMD, INTC Stocks Slip, While USAR, UUUU, MP Shares Gain",
+      "source": "finviz",
+      "score": -0.956,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/trump-says-china-chip-bill-015220510.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "NVDA, INTC, MU Re-rating Coming? World Trade Securities Sees Chip Recovery In 2027 As Earnings, Backlog Signal Expansion Despite Stock Correction",
+      "source": "finviz",
+      "score": 0.951,
+      "url": "https://finance.yahoo.com/technology/articles/nvda-intc-mu-rating-coming-051036185.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "One Nvidia Supplier Just Made a Move That Could Boost NVDA Stock in 2027 - Yahoo Finance",
+      "source": "google_news",
+      "score": 0.866,
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUc3V3F5dS14MFJtRk96SFZBVnYxYjN0ZVpLS1pkOXM2bjJwUXBzZHJURUxtVjRpR0kwV0oyRnlwVTBaQnR3X3Q3aGNTODlTTHNLdDJJRUFXckhDb1JKUGZySFlHaWtNeHNfVklEemlWSnY1aTlFV2N3NHFaSVIyU3FMMW10NkNGN2o2SVl4dS1nTW1jNVVTd1p3?oc=5",
+      "n_sources": 2,
+      "also_from": [
+        "finviz"
+      ],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Apple Beats Nvidia In AI\u2019s Biggest Year \u2014 Dan Niles Says AI Stocks Could Hit A \u2018Rough\u2019 Patch In Q1 2027 Before The Rebound",
+      "source": "yahoo_rss",
+      "score": 0.811,
+      "url": "https://stocktwits.com/news-articles/markets/equity/apple-beats-nvidia-2026-dan-niles-ai-stocks-hit-rough-patch-in-q1-2027-before-the-rebound/cNdMhe0Ra9g?.tsrc=rss",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    }
+  ]
 }
