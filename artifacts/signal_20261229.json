@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-29T17:07:27",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-29",
+  "last_close": 141.85,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 141.85,
+    "latest": 141.74,
+    "gap_pct": -0.0008,
+    "session": "pre-market",
+    "as_of_et": "06:37 ET"
+  },
+  "model_prob_up": 0.5428,
+  "prob_big_move": 0.4793,
+  "big_move_threshold": 0.024,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.1449,
+  "headline_count": 162,
+  "article_count": 199,
+  "fulltext": {
+    "stories": 162,
+    "read_full": 60,
+    "read_partial": 2,
+    "headline_only": 100,
+    "alt_searches": 12,
+    "elapsed_s": 70.9
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 5,
+  "stocktwits_bears": 7,
+  "advisory_composite": 0.5082,
+  "brain_top_news": [
+    {
+      "headline": "trump will not sign china ai chip bill but will le",
+      "source": "spokesman.com",
+      "category": "competitors",
+      "weight": 0.0073,
+      "impact": 0.01019
+    },
+    {
+      "headline": "smartphone chipset market 2026 mediatek qualcomm samsung 129238",
+      "source": "telecomlead.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": -0.01065
+    },
+    {
+      "headline": "trump declines to sign china ai chip bill warns of backlash",
+      "source": "staradvertiser.com",
+      "category": "competitors",
+      "weight": 0.0067,
+      "impact": 0.00555
+    },
+    {
+      "headline": "trump wont sign chip export bill lets it become law.htm",
+      "source": "hngn.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": -0.00976
+    },
+    {
+      "headline": "santa claus rally falters after cuba strikes chip export concerns weigh on wall street 6142051",
+      "source": "theepochtimes.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": 0.00097
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Dow's nearly 200-point fall led by losses in shares of NVIDIA Corp., Alphabet Inc. Cl A",
+      "source": "finviz",
+      "score": -0.968,
+      "url": "https://www.marketwatch.com/data-news/dow-s-nearly-200-point-fall-led-by-losses-in-shares-of-nvidia-corp-alphabet-inc-cl-a-6755511e-fe978856bfaa?mod=mw_FV",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Cathie Wood's Flagship ARK Fund Sold About Half Its NVIDIA Stake in Two Weeks. The Stock Is Down 25% This Year as Chip Export Fears Mount - 24/7 Wall St.",
+      "source": "google_news",
+      "score": -0.966,
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPOEJTUGliYTMxUk9UblVMVXNnZzBHSmJ0MXY2UjIySGtNZXhGYUlCTUE4eE1FX05JYXZKUkFEX2ZGOFlOUDRiME9NZTVzbmNlX0hNeDgyUWtrelhITnZHamRJWmgwSkNMcFhnQjlNb19iUmFERnJkTkFnRXk0OGlvODR5Q1FocjdPb2dWREtBOEJWcGxUb2s1VkN5Q19wN0xyU1d6OXRIM0pyYTNHRUlKeThGNlctaWQ3ZV9ZZ2JyMHhNOUZKYkJHb2FFY08yUU0taDVhRF91NXNuUVU4Zm9Pc0xra0lDNENGWnAteU11SkhUSXZZVWJWMVR1cnVsTEZSQmZjT1NCenExdw?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage -  BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "source": "finviz",
+      "score": -0.963,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-futures-slip-001950689.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "Nvidia Stock: Wall Street Sees 61% Upside from Here as Valuation Looks Attractive - Barchart.com",
+      "source": "google_news",
+      "score": 0.892,
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNclBKTGR5WnhRcjdLaUcwck5VbDN0ZzlWNllrR1RseVpldUx3R0x5S3h1QWV5ZHc2UUNuc1JtVXJyaWtvZ2RXRzlybzVLRXVzaEZmQXhOS2tpREtnTy01M3ZnUERZUnFyVHBvNlQwd3BWeDNTT1lVa3JOdDhHLTliQ1J2X1VjUlhqc3JpQjNBWGM0dlVmUXRkTkw5M2Ixa19YeXF0V1VHdXNpelNXQWwwcExrLTd2djFsbFZrd00xajQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Nvidia plans to become a frontier model company, will rent out AI hardware and monitor chips for decades \u2014 Jensen Huang eyes massive recurring revenue while rivaling top customers - Tom's Hardware",
+      "source": "Tom's Hardware",
+      "score": 0.743,
+      "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNUGp2R0tST1BlOXg3YWQzVkc2b3JSY2JKQ3ZPaXY5ZEhXMDFEZjIyRllDWWVmVGtFTWtuVUpuQzB0c3l2cGJ6bHZBQkRoUnRRS29XT3lDLTJ5enc1MnJ1LUl4YlZMNVczbjI5Y0dRUml2MnBSNHZNalN3cEN6SGtBUmpydk1lWWR3N18tWHlYZmxlbEp6TkpCRHA1Nm83OVVsbklieHo5cm1GTDdEaF9fZG91eXVMdlNlcWdvTlVndGk5QVhESXdLeURaY3R2NFU3MUR4akMzazc0ak5LSUJYV0tPTEFfeHhaREdadTZaV04tUmlweDFsaWpDUHNfMEZ3N0F3U0xxenJsZDRsU1piSHh5RXR3MXRnRWtoR1lSMkpKUzZqYjdraG9mbXEwSTNqOU9MNmM5UElseTBTVHN1X2NnX2V4dE9idElpSktfU2xuRXFQdURpbjh0VTQ4T3g5?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "Beth Kindig Sees Google Rivaling Nvidia In 2027 AI Chip Race - But Sees A Bigger Threat Putting Micron In Focus",
+      "source": "finviz",
+      "score": 0.742,
+      "url": "https://finance.yahoo.com/technology/ai/articles/beth-kindig-sees-google-rivaling-052916323.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}

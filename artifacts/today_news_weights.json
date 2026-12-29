@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-28",
-  "generated_at": "2026-12-28T17:06:10",
+  "entry_day": "2026-12-29",
+  "generated_at": "2026-12-29T17:04:21",
   "articles": [
     {
-      "headline": "michael burry chip stocks broadcom nvidia ai avgo 2026 12",
-      "source": "businessinsider.com",
+      "headline": "trump will not sign china ai chip bill but will le",
+      "source": "spokesman.com",
       "category": "competitors",
-      "weight": 0.0027,
-      "impact": -0.01283
+      "weight": 0.0073,
+      "impact": 0.01019
     },
     {
-      "headline": "trump sign bill restricting chinas access ai chips beijing warns countermeasures 6736406",
-      "source": "channelnewsasia.com",
+      "headline": "smartphone chipset market 2026 mediatek qualcomm samsung 129238",
+      "source": "telecomlead.com",
       "category": "competitors",
-      "weight": 0.0023,
-      "impact": 0.009
+      "weight": 0.0067,
+      "impact": -0.01065
     },
     {
-      "headline": "trump sign bill restricting chinas access ai chips beijing threatens retaliation 6736406",
-      "source": "channelnewsasia.com",
+      "headline": "trump declines to sign china ai chip bill warns of backlash",
+      "source": "staradvertiser.com",
       "category": "competitors",
-      "weight": 0.0022,
-      "impact": 0.01062
+      "weight": 0.0067,
+      "impact": 0.00555
     },
     {
-      "headline": "nvidia in 2026 ai chip breakthroughs growing competition and what lies ahead in 2027",
-      "source": "euronews.com",
+      "headline": "trump wont sign chip export bill lets it become law.htm",
+      "source": "hngn.com",
       "category": "competitors",
-      "weight": 0.0021,
-      "impact": 0.00231
+      "weight": 0.0066,
+      "impact": -0.00976
     },
     {
-      "headline": "buy broadcom at 398 why michael burrys value math matters more than todays multiple",
-      "source": "247wallst.com",
+      "headline": "santa claus rally falters after cuba strikes chip export concerns weigh on wall street 6142051",
+      "source": "theepochtimes.com",
       "category": "competitors",
-      "weight": 0.0021,
-      "impact": -0.00648
+      "weight": 0.0066,
+      "impact": 0.00097
     },
     {
-      "headline": "retroid pocket flip 3 display chip",
-      "source": "blogspan.net",
+      "headline": "324640 world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
+      "source": "naharnet.com",
       "category": "competitors",
-      "weight": 0.002,
-      "impact": 0.00356
+      "weight": 0.0066,
+      "impact": -0.00452
     },
     {
-      "headline": "michael burry chip stocks broadcom nvidia ai avgo 2026 12",
-      "source": "businessinsider.com",
-      "category": "nvda",
-      "weight": 0.002,
-      "impact": -0.01624
-    },
-    {
-      "headline": "grand theft auto vi unofficial pc port tequila ray tracing nvidia rtx",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.002,
-      "impact": 0.00674
-    },
-    {
-      "headline": "nvidias gtx 1080 ti refuses to die ai assisted doom the dark ages mod bypasses mandatory ray tracing achieves 64 fps at ",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.002,
-      "impact": 0.01389
-    },
-    {
-      "headline": "global semiconductor boom ai demand drives market beyond 18 trillion",
-      "source": "britainnews.net",
+      "headline": "trump calls taiwan part china ai chips export controls rcna616707",
+      "source": "nbcnews.com",
       "category": "competitors",
-      "weight": 0.002,
-      "impact": 0.00114
+      "weight": 0.0066,
+      "impact": 0.0033
+    },
+    {
+      "headline": "trump calls taiwan part of china warns us ai chip curbs could spark world war iii article 14112213.html",
+      "source": "moneycontrol.com",
+      "category": "competitors",
+      "weight": 0.0066,
+      "impact": 0.00339
+    },
+    {
+      "headline": "trump warns that ai chip export bill could spark world war iii 2000857227",
+      "source": "gizmodo.com",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": 0.01117
+    },
+    {
+      "headline": "trump china chip bill taiwan tensions 1882101",
+      "source": "ibtimes.com.au",
+      "category": "competitors",
+      "weight": 0.0065,
+      "impact": 0.00397
     }
   ]
 }
