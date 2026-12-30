@@ -1,0 +1,136 @@
+{
+  "generated_at": "2026-12-30T17:08:30",
+  "ticker": "NVDA",
+  "entry_day": "2026-12-30",
+  "last_close": 140.11,
+  "model_trained_through": "2026-12-02",
+  "gap_context": {
+    "prev_close": 140.11,
+    "latest": 140.54,
+    "gap_pct": 0.0031,
+    "session": "pre-market",
+    "as_of_et": "06:37 ET"
+  },
+  "model_prob_up": 0.5428,
+  "prob_big_move": 0.4793,
+  "big_move_threshold": 0.024,
+  "action": "HOLD (keep current position)",
+  "headline_sentiment": -0.1635,
+  "headline_count": 134,
+  "article_count": 173,
+  "fulltext": {
+    "stories": 134,
+    "read_full": 88,
+    "read_partial": 1,
+    "headline_only": 45,
+    "alt_searches": 12,
+    "elapsed_s": 105.2
+  },
+  "data_warnings": [],
+  "headlines_degraded": false,
+  "sentiment_backend": "finbert",
+  "stocktwits_bulls": 0,
+  "stocktwits_bears": 0,
+  "advisory_composite": 0.5054,
+  "brain_top_news": [
+    {
+      "headline": "china taiwan possible invasion impact stocks cuba chips export ban 2026 12",
+      "source": "businessinsider.com",
+      "category": "competitors",
+      "weight": 0.0093,
+      "impact": -0.01484
+    },
+    {
+      "headline": "openai may soon compete with nvidia as it wants to sell its jalapeno chip",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0074,
+      "impact": 0.00013
+    },
+    {
+      "headline": "rare earth stocks china magnets nvidia ai chip export curbs 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.007,
+      "impact": -0.01863
+    },
+    {
+      "headline": "trump taiwan china chips",
+      "source": "bostonglobe.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.0079
+    },
+    {
+      "headline": "29122026 chinese military university seeks nvidia chips despite us export curbs",
+      "source": "eurasiareview.com",
+      "category": "nvda",
+      "weight": 0.0068,
+      "impact": 0.004
+    }
+  ],
+  "most_negative": [
+    {
+      "title": "Nvidia (NASDAQ:NVDA) Stock Left Out of Bank of America\u2019s Top 5 Chip Picks for 2027 as Price Target Slashed 36% - Stocks Down Under",
+      "source": "google_news",
+      "score": -0.969,
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40eUdBZlJIZTkxZl9iNThOeHdEXzhhQjVJVWswVkNhMEVJNWtncXYzNDJKSFNRc2lMdUdOWHRFTVdjM1NOa3ZGQnRDNFBwd1h5YzV0aTZzcTVSdTJDWEduMXU3alhiMUlJSUhiYzJ1UUx0bEZZTU1KdFppeTZBQQ?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "headline_only",
+      "read_from": null
+    },
+    {
+      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google's Gemini -  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
+      "source": "finviz",
+      "score": -0.966,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/p-500-nasdaq-drop-most-225325657.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Nvidia Stock: Wall Street Analysts Are Cutting Price Targets. Time to Sell? - The Motley Fool",
+      "source": "google_news",
+      "score": -0.93,
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUS1xSjU5MGQ5U3c5Q1kwZGtXM3dHczNqUm1hY2xGOU5tVVBTdHl2clg0TnBORkp2bHRTcHhIcXlfc2FLdHFfTkxlYW1DVnc4eDlmSFprMWxZSVdfbE1oOEdsbnhRX0Y5WFg4NlFDbmh2NWJidi1HMzdFbHZxVnRGOWE3MzhJMnlyODN3UnZud1ZVOTlCN1NSc01nd1Rjc3lv?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "www.fool.com"
+    }
+  ],
+  "most_positive": [
+    {
+      "title": "NVDA Vs. AVGO - Strategist Picks Nvidia Over Broadcom Even As The Stocks 'Work Well As A Pair'",
+      "source": "finviz",
+      "score": 0.899,
+      "url": "https://finance.yahoo.com/markets/stocks/articles/nvda-vs-avgo-strategist-picks-032407216.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    },
+    {
+      "title": "Google expects 2027 TPU production at contract foundries to match Nvidia, Reuters reports - MLQ.ai",
+      "source": "MLQ.ai",
+      "score": 0.869,
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSWZTTk5NQnBKLTFvTVNvQ29KamxTbHoxeXdoc2FrRzRKZXFSSG1hTUZ1N25GRkoxQXRhUzRsdlV2d3VHZTVPTmZkaGRPRUlTdnJseVRWQUhNWmtENDJmRXdJVVcyd0xBbHFSQ1ZZREN0OHFaUVhvSEVkbWZYMDQwcktNZVFpWU9CR0U1V2I2SWdWQVlVUnVNRjUwVHdZdFp6MzExaWVGVVpmVVA0aVE?oc=5",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "mlq.ai"
+    },
+    {
+      "title": "AWS Raises Nvidia B200 Rental Rates By 10% - What's Driving The Hikes",
+      "source": "finviz",
+      "score": 0.76,
+      "url": "https://finance.yahoo.com/technology/ai/articles/aws-raises-nvidia-b200-rental-020534426.html",
+      "n_sources": 1,
+      "also_from": [],
+      "read_status": "full",
+      "read_from": "finance.yahoo.com"
+    }
+  ]
+}

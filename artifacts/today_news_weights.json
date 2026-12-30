@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-29",
-  "generated_at": "2026-12-29T17:04:21",
+  "entry_day": "2026-12-30",
+  "generated_at": "2026-12-30T17:04:32",
   "articles": [
     {
-      "headline": "trump will not sign china ai chip bill but will le",
-      "source": "spokesman.com",
+      "headline": "china taiwan possible invasion impact stocks cuba chips export ban 2026 12",
+      "source": "businessinsider.com",
       "category": "competitors",
-      "weight": 0.0073,
-      "impact": 0.01019
+      "weight": 0.0093,
+      "impact": -0.01484
     },
     {
-      "headline": "smartphone chipset market 2026 mediatek qualcomm samsung 129238",
-      "source": "telecomlead.com",
+      "headline": "openai may soon compete with nvidia as it wants to sell its jalapeno chip",
+      "source": "247wallst.com",
+      "category": "competitors",
+      "weight": 0.0074,
+      "impact": 0.00013
+    },
+    {
+      "headline": "rare earth stocks china magnets nvidia ai chip export curbs 2026 12",
+      "source": "businessinsider.com",
+      "category": "nvda",
+      "weight": 0.007,
+      "impact": -0.01863
+    },
+    {
+      "headline": "trump taiwan china chips",
+      "source": "bostonglobe.com",
+      "category": "competitors",
+      "weight": 0.0068,
+      "impact": 0.0079
+    },
+    {
+      "headline": "29122026 chinese military university seeks nvidia chips despite us export curbs",
+      "source": "eurasiareview.com",
+      "category": "nvda",
+      "weight": 0.0068,
+      "impact": 0.004
+    },
+    {
+      "headline": "after amd and nvidia intels optional telemetry software is reportedly writing 11 5 gb of data to ssds every day",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0067,
+      "impact": 0.004
+    },
+    {
+      "headline": "moore threads mtt c256 super node mtt s6000 gpu faster vs nvidia blackwell kimi k3",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0067,
+      "impact": 0.00777
+    },
+    {
+      "headline": "explainer whats in the us bill to curb ai chip exports to china 20261229",
+      "source": "news24.com",
       "category": "competitors",
       "weight": 0.0067,
-      "impact": -0.01065
+      "impact": -0.00038
     },
     {
-      "headline": "trump declines to sign china ai chip bill warns of backlash",
-      "source": "staradvertiser.com",
-      "category": "competitors",
+      "headline": "elon musk spacex nvidia standard rates starmind vera rubin",
+      "source": "wccftech.com",
+      "category": "nvda",
       "weight": 0.0067,
-      "impact": 0.00555
+      "impact": 0.00024
     },
     {
-      "headline": "trump wont sign chip export bill lets it become law.htm",
-      "source": "hngn.com",
-      "category": "competitors",
+      "headline": "intel xe5 gpu architecture next gen explorer island family 18a p process",
+      "source": "wccftech.com",
+      "category": "nvda",
       "weight": 0.0066,
-      "impact": -0.00976
-    },
-    {
-      "headline": "santa claus rally falters after cuba strikes chip export concerns weigh on wall street 6142051",
-      "source": "theepochtimes.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.00097
-    },
-    {
-      "headline": "324640 world shares are mixed after chip stocks sank on wall street while brent crude falls 3",
-      "source": "naharnet.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": -0.00452
-    },
-    {
-      "headline": "trump calls taiwan part china ai chips export controls rcna616707",
-      "source": "nbcnews.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.0033
-    },
-    {
-      "headline": "trump calls taiwan part of china warns us ai chip curbs could spark world war iii article 14112213.html",
-      "source": "moneycontrol.com",
-      "category": "competitors",
-      "weight": 0.0066,
-      "impact": 0.00339
-    },
-    {
-      "headline": "trump warns that ai chip export bill could spark world war iii 2000857227",
-      "source": "gizmodo.com",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": 0.01117
-    },
-    {
-      "headline": "trump china chip bill taiwan tensions 1882101",
-      "source": "ibtimes.com.au",
-      "category": "competitors",
-      "weight": 0.0065,
-      "impact": 0.00397
+      "impact": 0.00709
     }
   ]
 }
