@@ -1,76 +1,76 @@
 {
-  "entry_day": "2026-12-30",
-  "generated_at": "2026-12-30T17:04:32",
+  "entry_day": "2026-12-31",
+  "generated_at": "2026-12-31T17:03:52",
   "articles": [
     {
-      "headline": "china taiwan possible invasion impact stocks cuba chips export ban 2026 12",
-      "source": "businessinsider.com",
-      "category": "competitors",
-      "weight": 0.0093,
-      "impact": -0.01484
-    },
-    {
-      "headline": "openai may soon compete with nvidia as it wants to sell its jalapeno chip",
+      "headline": "nvidias ai chip dominance faces a 2027 inference test",
       "source": "247wallst.com",
       "category": "competitors",
-      "weight": 0.0074,
-      "impact": 0.00013
-    },
-    {
-      "headline": "rare earth stocks china magnets nvidia ai chip export curbs 2026 12",
-      "source": "businessinsider.com",
-      "category": "nvda",
       "weight": 0.007,
-      "impact": -0.01863
+      "impact": 0.00234
     },
     {
-      "headline": "trump taiwan china chips",
-      "source": "bostonglobe.com",
-      "category": "competitors",
-      "weight": 0.0068,
-      "impact": 0.0079
-    },
-    {
-      "headline": "29122026 chinese military university seeks nvidia chips despite us export curbs",
-      "source": "eurasiareview.com",
-      "category": "nvda",
-      "weight": 0.0068,
-      "impact": 0.004
-    },
-    {
-      "headline": "after amd and nvidia intels optional telemetry software is reportedly writing 11 5 gb of data to ssds every day",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.0067,
-      "impact": 0.004
-    },
-    {
-      "headline": "moore threads mtt c256 super node mtt s6000 gpu faster vs nvidia blackwell kimi k3",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.0067,
-      "impact": 0.00777
-    },
-    {
-      "headline": "explainer whats in the us bill to curb ai chip exports to china 20261229",
-      "source": "news24.com",
+      "headline": "oracle borrowing up to 16 billion to buy openai039s jalapeo chips the information reports",
+      "source": "thestar.com.my",
       "category": "competitors",
       "weight": 0.0067,
-      "impact": -0.00038
+      "impact": -0.00157
     },
     {
-      "headline": "elon musk spacex nvidia standard rates starmind vera rubin",
-      "source": "wccftech.com",
-      "category": "nvda",
-      "weight": 0.0067,
-      "impact": 0.00024
+      "headline": "cuba strikes and china chip curbs rattle wall street in final trading days of 2026 djia and nvidia in focus",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.0063,
+      "impact": 0.00645
     },
     {
-      "headline": "intel xe5 gpu architecture next gen explorer island family 18a p process",
+      "headline": "google nvidia 2027 ai chip production.html",
+      "source": "digitimes.com",
+      "category": "competitors",
+      "weight": 0.0063,
+      "impact": 0.00216
+    },
+    {
+      "headline": "broadcoms upcoming ai chip packages to consume 3 000w ai xpus pack 6 000 mm2 of stacked silicon and 12 hbm stacks frores",
+      "source": "tomshardware.com",
+      "category": "competitors",
+      "weight": 0.0063,
+      "impact": 0.00656
+    },
+    {
+      "headline": "nvidia sli reportedly unlocked on geforce rtx 50 series gpus dual rtx 5090s secure third place in 3dmark hall of fame",
       "source": "wccftech.com",
       "category": "nvda",
-      "weight": 0.0066,
-      "impact": 0.00709
+      "weight": 0.0063,
+      "impact": 0.00292
+    },
+    {
+      "headline": "nvidia patents ai controlled swiveling coolant nozzles to snipe hotspots that liquid baths miss preventing server meltdo",
+      "source": "wccftech.com",
+      "category": "nvda",
+      "weight": 0.0062,
+      "impact": 0.00512
+    },
+    {
+      "headline": "broadcom oracle openai chips financing.html",
+      "source": "digitimes.com",
+      "category": "competitors",
+      "weight": 0.0061,
+      "impact": -0.00652
+    },
+    {
+      "headline": "google meta ai chips nvidia alternatives 1841884",
+      "source": "ibtimes.co.uk",
+      "category": "competitors",
+      "weight": 0.006,
+      "impact": 0.01093
+    },
+    {
+      "headline": "strict financial screening surfaces three tech giants microsoft msft alphabet googl and broadcom avgo",
+      "source": "foreignpolicyjournal.com",
+      "category": "competitors",
+      "weight": 0.006,
+      "impact": 0.00493
     }
   ]
 }
